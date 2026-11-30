@@ -58,6 +58,16 @@ class Tutor:
         r.update(nota=nota, status=seletor.status(nota))
         return r
 
+    def desistir(self, aluno, qid, dicas_usadas=0):
+        """O aluno não sabe: mostra a resposta, conta como erro e não repete a questão."""
+        q = self.banco.questao(qid)
+        evento = "CHAT_ERRO_APOS_DICA" if dicas_usadas > 0 else "CHAT_ERRO"
+        nota = self.aluno.registrar(aluno, q["conceito"], evento)
+        self._feitas.setdefault(aluno, set()).add(qid)
+        return {"resultado": "desistiu", "evento": evento, "gabarito": q["gabarito"],
+                "explicacao": f'A forma correta é: "{q["gabarito"]}". {q.get("regra", "")}',
+                "nota": nota, "status": seletor.status(nota)}
+
     def painel(self, aluno):
         notas = self.aluno.notas(aluno)
         return [{"conceito": self.grafo.nome(c), "nota": notas[c], "status": seletor.status(notas[c])} for c in self.grafo.ids()]

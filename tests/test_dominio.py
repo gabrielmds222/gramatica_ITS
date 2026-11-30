@@ -94,3 +94,37 @@ def test_proxima_questao_percorre_o_grafo():
     t = Tutor()
     p = t.proxima_questao("c")
     assert p["conceito"] in (1, 2)
+
+
+def test_desistir_mostra_resposta_conta_erro_e_nao_repete():
+    t = Tutor()
+    t.responder_diagnostico("d", {"D1": "chegamos"})        # C1 = 40
+    q = t.banco.proxima(1)
+    r = t.desistir("d", q["id"], dicas_usadas=3)
+    assert r["gabarito"] == q["gabarito"] and r["nota"] == 34
+    assert t.banco.proxima(1, {q["id"]})["id"] != q["id"]
+    assert t.proxima_questao("d")["questao"]["id"] != q["id"]
+
+
+def test_acabar_questoes_do_conceito_nao_trava():
+    t = Tutor()
+    for q in [x for x in t.banco._chat if x["conceito"] == 1]:
+        t.desistir("e", q["id"], 0)
+    p = t.proxima_questao("e")
+    assert p is not None and p["conceito"] != 1
+
+
+def test_resposta_parcial_do_sujeito_sem_artigo():
+    q = next(x for x in BancoQuestoes()._chat if x["gabarito"] == "os convidados")
+    assert avaliador.classificar(q, "Os convidados") == "correta"
+    assert avaliador.classificar(q, "convidados") == "parcial"
+    r = avaliador.avaliar_chat(q, "convidados", 3)
+    assert r["evento"] == "CHAT_PARCIAL" and "os convidados" in r["explicacao"]
+
+
+def test_dica_1_ensina_a_regra_e_explicacao_traz_a_regra():
+    b = BancoQuestoes()
+    q = b.questao("Q4")
+    assert q["dicas"][0] == q["regra"] and len(q["dicas"]) == 3
+    r = avaliador.avaliar_chat(q, "xxx", 0)
+    assert q["regra"] in r["explicacao"]

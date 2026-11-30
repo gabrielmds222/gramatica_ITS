@@ -18,6 +18,8 @@ def classificar(questao, resposta):
         return "correta"
     if not r:
         return "errada"
+    if r in [normalizar(x) for x in questao.get("parciais", [])]:
+        return "parcial"
     # Parcial: quase igual ao gabarito (erro de digitação ou de acento). Trocar só o verbo
     # (ex.: manter "chegou" em vez de "chegaram") continua sendo erro.
     melhor = max(SequenceMatcher(None, r, c).ratio() for c in certas)
@@ -35,8 +37,10 @@ def evento_chat(resultado, dicas_usadas):
 def avaliar_chat(questao, resposta, dicas_usadas=0):
     resultado = classificar(questao, resposta)
     explicacao = ""
-    if resultado != "correta":
-        explicacao = f'A forma correta é: "{questao["gabarito"]}". {questao["dicas"][2]}'
+    if resultado == "parcial":
+        explicacao = f'Você chegou perto. A resposta completa é: "{questao["gabarito"]}".'
+    elif resultado == "errada":
+        explicacao = f'A forma correta é: "{questao["gabarito"]}". {questao.get("regra", "")}'
     return {"resultado": resultado, "evento": evento_chat(resultado, dicas_usadas), "explicacao": explicacao}
 
 

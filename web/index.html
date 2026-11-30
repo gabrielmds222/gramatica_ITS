@@ -32,6 +32,9 @@
   .bar > i { display:block; height:100%; }
   .tag { float:right; color:var(--mut); }
   .hidden { display:none; }
+  .bar2 { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+  .link { background:none; border:none; color:var(--mut); font-size:13px; text-decoration:underline; padding:4px; cursor:pointer; }
+  .big { font-size:22px; margin:10px 0; }
 </style>
 </head>
 <body>
@@ -42,7 +45,7 @@
 </main>
 <script>
 const $ = (id) => document.getElementById(id);
-let aluno = "", qAtual = null, dicas = 0;
+let aluno = "", qAtual = null, dicas = 0, conceitoAtual = null, respondidas = 0, statusAntes = "";
 
 function esc(s) { const d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
 async function api(path, opts) {
@@ -51,9 +54,10 @@ async function api(path, opts) {
   return r.json();
 }
 const post = (path, body) => api(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+const painelDe = () => api("/painel/" + encodeURIComponent(aluno));
 
 function telaNome() {
-  $("area").innerHTML = `<h2>Bem-vindo!</h2><p class="mut">Você vai responder um diagnóstico rápido e depois praticar com frases.</p>
+  $("area").innerHTML = `<h2>Bem-vindo!</h2><p class="mut">Você vai responder um diagnóstico rápido e depois praticar com frases. Pode pausar quando quiser.</p>
     <input type="text" id="nome" placeholder="Seu nome"><div class="row"><button class="pri" id="ok">Começar</button></div>`;
   $("ok").onclick = iniciar;
   $("nome").onkeydown = (e) => { if (e.key === "Enter") iniciar(); };
@@ -63,7 +67,7 @@ function telaNome() {
 async function iniciar() {
   aluno = $("nome").value.trim();
   if (!aluno) return;
-  const p = await api("/painel/" + encodeURIComponent(aluno));
+  const p = await painelDe();
   desenharPainel(p);
   if (p.every((c) => c.nota === 0)) telaDiagnostico(); else proxima();
 }
@@ -82,27 +86,61 @@ async function telaDiagnostico() {
       resp[q.id] = q.opcoes[+document.querySelector("input[name=o]:checked").value];
       if (++i < qs.length) { mostrar(); return; }
       await post("/diagnostico", { aluno, respostas: resp });
-      desenharPainel(await api("/painel/" + encodeURIComponent(aluno)));
-      proxima();
+      desenharPainel(await painelDe());
+      $("area").innerHTML = `<h2>Diagnóstico concluído!</h2><p>Montei seu mapa de conhecimento (veja ao lado). Agora vamos praticar.</p>
+        <div class="row"><button class="pri" id="go">Começar a praticar</button></div>`;
+      $("go").onclick = proxima;
     };
   };
   mostrar();
 }
 
-async function proxima() {
+// Busca a próxima questão; ao mudar de conceito ou a cada 5 questões, mostra uma tela de respiro.
+async function proxima(forcar) {
   const p = await api("/proxima/" + encodeURIComponent(aluno));
   if (p.fim) { $("area").innerHTML = `<h2>Parabéns!</h2><p>Você dominou todos os conceitos disponíveis.</p>`; return; }
+  const mudou = conceitoAtual !== null && p.conceito !== conceitoAtual;
+  const cansou = respondidas > 0 && respondidas % 5 === 0 && forcar !== "continuar";
+  if ((mudou || cansou) && forcar !== "continuar") { telaRespiro(p, mudou); return; }
+  conceitoAtual = p.conceito;
+  mostrarQuestao(p);
+}
+
+function telaRespiro(p, mudou) {
+  const titulo = mudou ? "Novo conceito" : "Que tal uma pausa?";
+  const texto = mudou ? `Vamos agora para <b>${esc(p.conceito)}</b>.` : `Você já respondeu ${respondidas} questões. Continue com <b>${esc(p.conceito)}</b> ou descanse um pouco.`;
+  $("area").innerHTML = `<h2>${titulo}</h2><p class="big">${texto}</p>
+    <div class="row"><button class="pri" id="go">Continuar</button><button id="parar">Encerrar por hoje</button></div>`;
+  $("go").onclick = () => { conceitoAtual = p.conceito; mostrarQuestao(p); };
+  $("parar").onclick = encerrar;
+}
+
+async function encerrar() {
+  const p = await painelDe();
+  desenharPainel(p);
+  const dom = p.filter((c) => c.status === "dominado").length;
+  $("area").innerHTML = `<h2>Até a próxima!</h2><p class="big">Você domina ${dom} de ${p.length} conceitos.</p>
+    <p class="mut">Seu progresso está salvo enquanto o servidor estiver ligado. Para voltar, entre com o mesmo nome.</p>
+    <div class="row"><button class="pri" id="volta">Voltar a praticar</button></div>`;
+  $("volta").onclick = () => { respondidas = 0; proxima("continuar"); };
+}
+
+function mostrarQuestao(p) {
   qAtual = p; dicas = 0;
-  $("area").innerHTML = `<h2>${esc(p.conceito)}</h2><div class="mut">Complete ou corrija a frase.</div>
+  $("area").innerHTML = `<div class="bar2"><div><h2>${esc(p.conceito)}</h2><div class="mut">Complete ou corrija a frase.</div></div>
+      <button class="link" id="pausa">Pausar</button></div>
     <div class="q">${esc(p.enunciado)}</div>
     <input type="text" id="resp" placeholder="Digite sua resposta">
     <div id="dicas"></div>
-    <div class="row"><button class="pri" id="enviar">Responder</button><button id="dica">Pedir dica (0/3)</button></div>
+    <div class="row"><button class="pri" id="enviar">Responder</button><button id="dica">Pedir dica (0/3)</button>
+      <button class="link" id="naosei">Não sei, ver resposta</button></div>
     <div id="fb"></div>`;
   $("resp").focus();
   $("resp").onkeydown = (e) => { if (e.key === "Enter") enviar(); };
   $("enviar").onclick = enviar;
   $("dica").onclick = pedirDica;
+  $("naosei").onclick = naoSei;
+  $("pausa").onclick = encerrar;
 }
 
 async function pedirDica() {
@@ -114,16 +152,27 @@ async function pedirDica() {
   if (dicas >= 3) $("dica").disabled = true;
 }
 
+function travar() { ["enviar", "dica", "naosei", "resp"].forEach((i) => $(i).disabled = true); }
+function botaoSeguinte() { respondidas++; $("fb").innerHTML += `<div class="row"><button class="pri" id="seg">Próxima questão</button></div>`; $("seg").onclick = () => proxima(); $("seg").focus(); }
+
 async function enviar() {
   const r = $("resp").value.trim();
   if (!r) return;
   const res = await post("/responder", { aluno, questao_id: qAtual.questao_id, resposta: r, dicas_usadas: dicas });
-  const rot = { correta: "Correto!", parcial: "Quase! Confira acentos e digitação.", errada: "Ainda não." }[res.resultado];
+  const rot = { correta: "Correto!", parcial: "Quase!", errada: "Ainda não. Tente de novo ou veja a resposta." }[res.resultado];
+  const mostraExp = res.resultado !== "correta";
   $("fb").innerHTML = `<div class="fb ${res.resultado}"><b>${rot}</b> Nota do conceito: ${res.nota} (${esc(res.status)}).` +
-    (res.explicacao ? `<br>${esc(res.explicacao)}` : "") + `</div>` +
-    (res.resultado === "correta" ? `<div class="row"><button class="pri" id="seg">Próxima questão</button></div>` : "");
-  if (res.resultado === "correta") { $("enviar").disabled = true; $("dica").disabled = true; $("seg").onclick = proxima; $("seg").focus(); }
-  desenharPainel(await api("/painel/" + encodeURIComponent(aluno)));
+    (res.status === "dominado" && res.resultado === "correta" ? "<br><b>Você dominou este conceito!</b>" : "") +
+    ((res.resultado === "parcial" || (mostraExp && dicas >= 3)) ? `<br>${esc(res.explicacao)}` : "") + `</div>`;
+  if (res.resultado === "correta") { travar(); botaoSeguinte(); }
+  desenharPainel(await painelDe());
+}
+
+async function naoSei() {
+  const res = await post("/desistir", { aluno, questao_id: qAtual.questao_id, resposta: "", dicas_usadas: dicas });
+  $("fb").innerHTML = `<div class="fb errada"><b>Sem problema, vamos aprender com isso.</b><br>${esc(res.explicacao)}<br>Nota do conceito: ${res.nota} (${esc(res.status)}).</div>`;
+  travar(); botaoSeguinte();
+  desenharPainel(await painelDe());
 }
 
 function desenharPainel(p) {

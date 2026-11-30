@@ -91,10 +91,31 @@ chat += [
  (15,"Corrija: \"Necessitam-se de voluntários.\"","Necessita-se de voluntários.",[],"corrigiu para outra forma incorreta",["\"de voluntários\" é complemento com preposição, não sujeito.","Com verbo preposicionado, o sujeito é indeterminado.","Singular: necessita-se."]),
  (15,"Corrija: \"Vivem-se bem nesta cidade.\"","Vive-se bem nesta cidade.",[],"corrigiu para outra forma incorreta",["\"Viver\" é verbo intransitivo, sem sujeito.","Não há termo para o verbo concordar.","Singular com \"se\": vive-se."]),
 ]
-out={"conceitos":[{"id":i,"codigo":f"C{i}","nome":n,"nivel":l} for i,(n,l) in conceitos.items()],
+
+# Regra de cada conceito: vira a dica 1 (ensina antes de perguntar) e entra na explicação do erro
+regras = {
+ 1:"O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+ 2:"Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+ 3:"Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+ 4:"O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+ 5:"Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+ 6:"Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+ 7:"Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+ 8:"Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+ 9:"Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+ 10:"Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+ 11:"Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+ 12:"Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+ 13:"Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+ 14:"Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+ 15:"Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+}
+# Respostas que merecem crédito parcial (acertou parte, mas não a resposta completa)
+parciais = {"os convidados":["convidados"], "saíram de campo":["saíram"], "corrigiu as provas":["corrigiu"]}
+out={"conceitos":[{"id":i,"codigo":f"C{i}","nome":n,"nivel":l,"regra":regras[i]} for i,(n,l) in conceitos.items()],
  "pre_requisitos":[{"conceito":a,"requisito":b} for a,b in prereq],
  "diagnostico":[{"id":f"D{c}","conceito":c,"enunciado":e,"opcoes":o,"correta":o[k]} for c,(e,o,k) in diag.items()],
- "chat":[{"id":f"Q{n}","conceito":c,"enunciado":e,"gabarito":g,"aceitas":a,"criterio_parcial":p,"dicas":d} for n,(c,e,g,a,p,d) in enumerate(chat,1)]}
+ "chat":[{"id":f"Q{n}","conceito":c,"enunciado":e,"gabarito":g,"aceitas":a,"parciais":parciais.get(g,[]),"criterio_parcial":p,"regra":regras[c],"dicas":[regras[c], d[0]+" "+d[1], d[2]]} for n,(c,e,g,a,p,d) in enumerate(chat,1)]}
 assert len(diag)==10 and all(len(x[5])==3 for x in chat) and len(chat)==60
 json.dump(out,open(DATA/"dominio.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
 print("ok",len(out["chat"]),"questões de chat")
