@@ -1,0 +1,62 @@
+"""API opcional para um front em qualquer linguagem.
+Rodar na raiz do repo:  uvicorn src.api:app --reload
+Documentação interativa em http://127.0.0.1:8000/docs"""
+from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
+from src.tutor import Tutor
+
+app = FastAPI(title="ITS de Gramática")
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+tutor = Tutor()
+
+
+class RespDiag(BaseModel):
+    aluno: str
+    respostas: dict  # {"D1": "chegamos", ...}
+
+
+class RespChat(BaseModel):
+    aluno: str
+    questao_id: str
+    resposta: str
+    dicas_usadas: int = 0
+
+
+@app.get("/diagnostico")
+def diagnostico():
+    # não expõe a resposta certa ao front
+    return [{k: v for k, v in q.items() if k != "correta"} for q in tutor.diagnostico()]
+
+
+@app.post("/diagnostico")
+def responder_diagnostico(r: RespDiag):
+    return tutor.responder_diagnostico(r.aluno, r.respostas)
+
+
+@app.get("/proxima/{aluno}")
+def proxima(aluno: str):
+    p = tutor.proxima_questao(aluno)
+    if not p:
+        return {"fim": True}
+    q = p["questao"]
+    return {"fim": False, "conceito": p["conceito_nome"], "questao_id": q["id"],
+            "enunciado": q["enunciado"], "reforco": p["reforco"]}
+
+
+@app.get("/dica/{aluno}/{questao_id}/{n}")
+def dica(aluno: str, questao_id: str, n: int):
+    try:
+        return {"dica": tutor.dica(aluno, questao_id, n)}
+    except (ValueError, KeyError) as e:
+        raise HTTPException(400, str(e))
+
+
+@app.post("/responder")
+def responder(r: RespChat):
+    return tutor.responder(r.aluno, r.questao_id, r.resposta, r.dicas_usadas)
+
+
+@app.get("/painel/{aluno}")
+def painel(aluno: str):
+    return tutor.painel(aluno)

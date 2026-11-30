@@ -1,0 +1,35 @@
+"""Banco de questões: diagnóstico, questões de chat e dicas."""
+import json
+from src.config import DOMINIO_JSON, MAX_DICAS
+
+
+class BancoQuestoes:
+    def __init__(self, dados=None):
+        if dados is None:
+            dados = json.loads(DOMINIO_JSON.read_text(encoding="utf8"))
+        self._diag = dados["diagnostico"]
+        self._chat = dados["chat"]
+        self._por_id = {q["id"]: q for q in self._diag + self._chat}
+
+    def questao(self, qid):
+        return self._por_id[qid]
+
+    def diagnostico(self):
+        """As 10 questões de múltipla escolha, em ordem de conceito."""
+        return [dict(q) for q in self._diag]
+
+    def conceitos_do_diagnostico(self):
+        return [q["conceito"] for q in self._diag]
+
+    def proxima(self, conceito, ja_feitas=()):
+        """Próxima questão de chat do conceito que ainda não foi feita (ou None)."""
+        for q in self._chat:
+            if q["conceito"] == conceito and q["id"] not in set(ja_feitas):
+                return q
+        return None
+
+    def dica(self, qid, n):
+        """Dica n (1 a 3) da questão; da mais geral à mais específica."""
+        if not 1 <= n <= MAX_DICAS:
+            raise ValueError("A dica deve ser de 1 a 3.")
+        return self._por_id[qid]["dicas"][n - 1]

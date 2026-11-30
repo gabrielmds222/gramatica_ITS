@@ -58,10 +58,43 @@ chat=[
  (15,"Corrija: \"Precisam-se de funcionários.\"","Precisa-se de funcionários.",[],"corrigiu para outra forma incorreta",["\"de funcionários\" é preposicionado, logo não é sujeito.","Com verbo que pede preposição, o sujeito é indeterminado.","Singular com \"se\": precisa-se."]),
  (15,"Corrija: \"Tratam-se de questões importantes.\"","Trata-se de questões importantes.",[],"corrigiu para outra forma incorreta",["\"Tratar-se de\" pede preposição.","\"de questões importantes\" não é sujeito.","Singular: trata-se."]),
 ]
+
+chat += [
+ (1,"Complete: \"Eu ___ (ter) uma ideia agora.\"","tenho",[],"escreveu uma forma de ter, mas na pessoa ou no tempo errados",["Quem tem a ideia? Em que tempo está a frase?","\"Eu\" é 1ª pessoa do singular e \"agora\" indica presente.","Presente de \"ter\", 1ª pessoa do singular: t_nho."]),
+ (1,"Complete: \"Elas ___ (pôr) os livros na mesa ontem.\"","puseram",[],"usou \"pôr\" no tempo ou na pessoa errados",["Identifique quem pôs e quando.","\"Elas\" é 3ª pessoa do plural; \"ontem\" pede pretérito perfeito.","Pretérito perfeito de \"pôr\", 3ª pessoa do plural: p_seram."]),
+ (2,"Em \"O professor corrigiu as provas\", qual é o predicado?","corrigiu as provas",["corrigiu as provas."],"disse apenas \"corrigiu\"",["O predicado é o que se declara sobre o sujeito.","Ache primeiro o sujeito: quem corrigiu?","O sujeito é \"O professor\". O resto é o predicado."]),
+ (2,"Em \"Nós estudamos juntos\", qual é o sujeito?","Nós",["nós"],"disse \"Nós estudamos\"",["Pergunte ao verbo: quem estudou?","O sujeito é quem pratica a ação.","Quem estudou juntos? \"Nós\"."]),
+ (3,"Em \"Os resultados da pesquisa surpreenderam\", qual é o núcleo do sujeito?","resultados",["Os resultados"],"citou \"pesquisa\"",["O núcleo é a palavra com a qual o verbo concorda.","O que surpreendeu: os resultados ou a pesquisa?","Núcleo: resultados. \"da pesquisa\" especifica de que resultados se fala."]),
+ (3,"Em \"A casa dos meus avós fica longe\", qual é o núcleo do sujeito?","casa",["A casa"],"citou \"avós\"",["Procure a palavra que o verbo \"fica\" acompanha.","O que fica longe: a casa ou os avós?","Núcleo: casa."]),
+ (4,"Corrija: \"Os professores explicou a matéria.\"","Os professores explicaram a matéria.",[],"corrigiu o verbo mas alterou outra parte da frase",["Compare o número do sujeito com o do verbo.","\"Os professores\" está no plural.","Plural: explicaram."]),
+ (4,"Corrija: \"A aluna entregaram o trabalho.\"","A aluna entregou o trabalho.",[],"corrigiu o verbo para outra forma incorreta",["O verbo deve concordar com o sujeito.","\"A aluna\" está no singular.","Singular: entregou."]),
+ (5,"Corrija: \"A lista de convidados chegaram ontem.\"","A lista de convidados chegou ontem.",[],"identificou o erro mas não corrigiu o verbo",["Quem chegou: a lista ou os convidados?","O verbo concorda com o núcleo do sujeito.","Núcleo \"lista\" (singular): chegou."]),
+ (5,"Corrija: \"O resultado das provas, divulgado hoje, surpreenderam.\"","O resultado das provas, divulgado hoje, surpreendeu.",[],"corrigiu o verbo para outra forma incorreta",["Ignore o trecho entre vírgulas e ache o núcleo.","O núcleo é \"resultado\".","Singular: surpreendeu."]),
+ (6,"Corrija: \"Apareceu várias dúvidas durante a aula.\"","Apareceram várias dúvidas durante a aula.",[],"percebeu o erro mas manteve o singular",["Procure o sujeito: o que apareceu?","O sujeito (\"várias dúvidas\") vem depois do verbo.","Plural: apareceram."]),
+ (6,"Corrija: \"Acabou ontem as aulas.\"","Acabaram ontem as aulas.",[],"percebeu o erro mas manteve o singular",["Quem acabou? Procure o sujeito.","O sujeito é \"as aulas\", depois do verbo.","Plural: acabaram."]),
+ (7,"Corrija: \"O livro e a caneta estava na mesa.\"","O livro e a caneta estavam na mesa.",[],"manteve o verbo no singular",["Quantos núcleos tem o sujeito?","\"O livro\" e \"a caneta\" formam um sujeito composto.","Plural: estavam."]),
+ (7,"Corrija: \"Maria e João foi ao mercado.\"","Maria e João foram ao mercado.",[],"manteve o verbo no singular",["Quantas pessoas formam o sujeito?","Dois núcleos ligados por \"e\".","Plural: foram."]),
+ (8,"Corrija: \"A equipe venceram o campeonato.\"","A equipe venceu o campeonato.",[],"manteve o verbo no plural",["\"Equipe\" está no singular ou no plural?","Coletivo no singular pede verbo no singular.","Singular: venceu."]),
+ (8,"Corrija: \"A multidão gritaram o nome do cantor.\"","A multidão gritou o nome do cantor.",[],"manteve o verbo no plural",["Olhe a forma da palavra \"multidão\".","Núcleo coletivo, singular.","Singular: gritou."]),
+ (9,"Corrija: \"Vinte por cento da turma faltaram.\"","Vinte por cento da turma faltou.",[],"manteve o verbo no plural",["A porcentagem vem seguida de qual substantivo?","\"da turma\" está no singular.","Singular: faltou."]),
+ (9,"Complete: \"Cinquenta por cento dos votos ___ (ser) anulados.\"","foram",[],"usou o singular (foi)",["Com porcentagem, o verbo pode concordar com o substantivo que a segue.","\"dos votos\" está no plural.","Plural: foram."]),
+ (10,"Complete: \"Fomos nós que ___ (organizar) a festa.\"","organizamos",[],"usou a 3ª pessoa (organizaram)",["O \"que\" retoma qual palavra?","O \"que\" retoma \"nós\".","1ª pessoa do plural: organizamos."]),
+ (10,"Complete: \"Foram eles que ___ (fazer) o convite.\"","fizeram",[],"usou o singular (fez)",["O \"que\" retoma qual palavra?","Retoma \"eles\" (3ª pessoa do plural).","Plural: fizeram."]),
+ (11,"Complete: \"Tu e eu ___ (ser) amigos.\"","somos",[],"usou outra pessoa",["A 1ª pessoa prevalece no sujeito composto.","\"Eu\" é 1ª pessoa; \"tu\", 2ª.","1ª pessoa do plural: somos."]),
+ (11,"Complete: \"Eu, ela e os meninos ___ (sair) cedo.\"","saímos",[],"usou a 3ª pessoa (saíram)",["Observe as pessoas que formam o sujeito.","Há \"eu\" (1ª pessoa) no sujeito.","1ª pessoa do plural: saímos."]),
+ (12,"Corrija: \"Fazem cinco anos que não o vejo.\"","Faz cinco anos que não o vejo.",[],"percebeu o erro mas não corrigiu o verbo",["Esse \"fazer\" indica tempo decorrido.","Verbo sem sujeito fica no singular.","Singular: faz."]),
+ (12,"Corrija: \"Houveram muitos problemas na reunião.\"","Houve muitos problemas na reunião.",[],"corrigiu para outra forma incorreta",["\"Haver\" com sentido de ocorrer não tem sujeito.","\"Muitos problemas\" é objeto direto.","Singular: houve."]),
+ (13,"Corrija: \"Podem haver problemas no sistema.\"","Pode haver problemas no sistema.",[],"corrigiu só \"haver\", mantendo o auxiliar no plural",["O verbo \"haver\" aqui não tem sujeito.","O auxiliar acompanha o verbo impessoal.","Singular: pode haver."]),
+ (13,"Corrija: \"Devem fazer dez anos que nos conhecemos.\"","Deve fazer dez anos que nos conhecemos.",[],"corrigiu só um dos verbos",["O verbo \"fazer\" indica tempo e não tem sujeito.","O auxiliar acompanha o verbo impessoal.","Singular: deve fazer."]),
+ (14,"Corrija: \"Compra-se livros usados.\"","Compram-se livros usados.",[],"percebeu o erro mas manteve o singular",["Nessa construção, \"livros usados\" é o sujeito.","O verbo concorda com o sujeito paciente.","Plural: compram-se."]),
+ (14,"Corrija: \"Conserta-se relógios.\"","Consertam-se relógios.",[],"percebeu o erro mas manteve o singular",["Quem é consertado? Os relógios.","\"Relógios\" é o sujeito paciente.","Plural: consertam-se."]),
+ (15,"Corrija: \"Necessitam-se de voluntários.\"","Necessita-se de voluntários.",[],"corrigiu para outra forma incorreta",["\"de voluntários\" é complemento com preposição, não sujeito.","Com verbo preposicionado, o sujeito é indeterminado.","Singular: necessita-se."]),
+ (15,"Corrija: \"Vivem-se bem nesta cidade.\"","Vive-se bem nesta cidade.",[],"corrigiu para outra forma incorreta",["\"Viver\" é verbo intransitivo, sem sujeito.","Não há termo para o verbo concordar.","Singular com \"se\": vive-se."]),
+]
 out={"conceitos":[{"id":i,"codigo":f"C{i}","nome":n,"nivel":l} for i,(n,l) in conceitos.items()],
  "pre_requisitos":[{"conceito":a,"requisito":b} for a,b in prereq],
- "diagnostico":[{"conceito":c,"enunciado":e,"opcoes":o,"correta":o[k]} for c,(e,o,k) in diag.items()],
- "chat":[{"conceito":c,"enunciado":e,"gabarito":g,"aceitas":a,"criterio_parcial":p,"dicas":d} for c,e,g,a,p,d in chat]}
-assert len(diag)==10 and all(len(x[5])==3 for x in chat) and len(chat)==30
+ "diagnostico":[{"id":f"D{c}","conceito":c,"enunciado":e,"opcoes":o,"correta":o[k]} for c,(e,o,k) in diag.items()],
+ "chat":[{"id":f"Q{n}","conceito":c,"enunciado":e,"gabarito":g,"aceitas":a,"criterio_parcial":p,"dicas":d} for n,(c,e,g,a,p,d) in enumerate(chat,1)]}
+assert len(diag)==10 and all(len(x[5])==3 for x in chat) and len(chat)==60
 json.dump(out,open(DATA/"dominio.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
 print("ok",len(out["chat"]),"questões de chat")
