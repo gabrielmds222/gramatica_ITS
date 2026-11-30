@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITS de Gramática</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1f2937; --mut:#6b7280; --bd:#e5e7eb; --pri:#2563eb; --ok:#16a34a; --warn:#d97706; --err:#dc2626; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#fff; border-bottom:1px solid var(--bd); padding:14px 24px; display:flex; align-items:center; justify-content:space-between; }
+  header h1 { font-size:18px; margin:0; }
+  header span { color:var(--mut); font-size:13px; }
+  main { display:grid; grid-template-columns:1fr 340px; gap:20px; max-width:1100px; margin:20px auto; padding:0 16px; }
+  @media (max-width:820px) { main { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--bd); border-radius:12px; padding:20px; }
+  h2 { font-size:16px; margin:0 0 4px; }
+  .mut { color:var(--mut); font-size:13px; }
+  .q { font-size:19px; margin:14px 0; line-height:1.4; }
+  input[type=text] { width:100%; padding:12px; font-size:16px; border:1px solid var(--bd); border-radius:8px; }
+  button { font-size:15px; padding:10px 16px; border-radius:8px; border:1px solid var(--bd); background:#fff; cursor:pointer; }
+  button.pri { background:var(--pri); color:#fff; border-color:var(--pri); }
+  button:disabled { opacity:.5; cursor:default; }
+  .row { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; }
+  .opt { display:block; padding:10px 12px; border:1px solid var(--bd); border-radius:8px; margin:6px 0; cursor:pointer; }
+  .opt:hover { background:#f3f4f6; }
+  .fb { margin-top:14px; padding:12px; border-radius:8px; font-size:15px; }
+  .fb.correta { background:#dcfce7; } .fb.parcial { background:#fef3c7; } .fb.errada { background:#fee2e2; }
+  .hint { margin-top:10px; padding:10px 12px; background:#eff6ff; border-radius:8px; font-size:14px; }
+  .conc { margin:9px 0; font-size:13px; }
+  .bar { height:8px; border-radius:4px; background:#e5e7eb; overflow:hidden; margin-top:3px; }
+  .bar > i { display:block; height:100%; }
+  .tag { float:right; color:var(--mut); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<header><h1>ITS de Gramática</h1><span>Concordância verbal · norma-padrão</span></header>
+<main>
+  <section class="card" id="area"></section>
+  <aside class="card"><h2>Seu progresso</h2><div class="mut">Nota de 0 a 100 por conceito. Dominado a partir de 80.</div><div id="painel"></div></aside>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let aluno = "", qAtual = null, dicas = 0;
+
+function esc(s) { const d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  if (!r.ok) throw new Error(await r.text());
+  return r.json();
+}
+const post = (path, body) => api(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+
+function telaNome() {
+  $("area").innerHTML = `<h2>Bem-vindo!</h2><p class="mut">Você vai responder um diagnóstico rápido e depois praticar com frases.</p>
+    <input type="text" id="nome" placeholder="Seu nome"><div class="row"><button class="pri" id="ok">Começar</button></div>`;
+  $("ok").onclick = iniciar;
+  $("nome").onkeydown = (e) => { if (e.key === "Enter") iniciar(); };
+  $("nome").focus();
+}
+
+async function iniciar() {
+  aluno = $("nome").value.trim();
+  if (!aluno) return;
+  const p = await api("/painel/" + encodeURIComponent(aluno));
+  desenharPainel(p);
+  if (p.every((c) => c.nota === 0)) telaDiagnostico(); else proxima();
+}
+
+async function telaDiagnostico() {
+  const qs = await api("/diagnostico");
+  let i = 0; const resp = {};
+  const mostrar = () => {
+    const q = qs[i];
+    $("area").innerHTML = `<h2>Diagnóstico</h2><div class="mut">Questão ${i + 1} de ${qs.length}</div>
+      <div class="q">${esc(q.enunciado)}</div>` +
+      q.opcoes.map((o, k) => `<label class="opt"><input type="radio" name="o" value="${k}"> ${esc(o)}</label>`).join("") +
+      `<div class="row"><button class="pri" id="prox" disabled>${i === qs.length - 1 ? "Finalizar" : "Próxima"}</button></div>`;
+    document.querySelectorAll("input[name=o]").forEach((r) => r.onchange = () => $("prox").disabled = false);
+    $("prox").onclick = async () => {
+      resp[q.id] = q.opcoes[+document.querySelector("input[name=o]:checked").value];
+      if (++i < qs.length) { mostrar(); return; }
+      await post("/diagnostico", { aluno, respostas: resp });
+      desenharPainel(await api("/painel/" + encodeURIComponent(aluno)));
+      proxima();
+    };
+  };
+  mostrar();
+}
+
+async function proxima() {
+  const p = await api("/proxima/" + encodeURIComponent(aluno));
+  if (p.fim) { $("area").innerHTML = `<h2>Parabéns!</h2><p>Você dominou todos os conceitos disponíveis.</p>`; return; }
+  qAtual = p; dicas = 0;
+  $("area").innerHTML = `<h2>${esc(p.conceito)}</h2><div class="mut">Complete ou corrija a frase.</div>
+    <div class="q">${esc(p.enunciado)}</div>
+    <input type="text" id="resp" placeholder="Digite sua resposta">
+    <div id="dicas"></div>
+    <div class="row"><button class="pri" id="enviar">Responder</button><button id="dica">Pedir dica (0/3)</button></div>
+    <div id="fb"></div>`;
+  $("resp").focus();
+  $("resp").onkeydown = (e) => { if (e.key === "Enter") enviar(); };
+  $("enviar").onclick = enviar;
+  $("dica").onclick = pedirDica;
+}
+
+async function pedirDica() {
+  if (dicas >= 3) return;
+  dicas++;
+  const d = await api(`/dica/${encodeURIComponent(aluno)}/${qAtual.questao_id}/${dicas}`);
+  $("dicas").innerHTML += `<div class="hint"><b>Dica ${dicas}:</b> ${esc(d.dica)}</div>`;
+  $("dica").textContent = `Pedir dica (${dicas}/3)`;
+  if (dicas >= 3) $("dica").disabled = true;
+}
+
+async function enviar() {
+  const r = $("resp").value.trim();
+  if (!r) return;
+  const res = await post("/responder", { aluno, questao_id: qAtual.questao_id, resposta: r, dicas_usadas: dicas });
+  const rot = { correta: "Correto!", parcial: "Quase! Confira acentos e digitação.", errada: "Ainda não." }[res.resultado];
+  $("fb").innerHTML = `<div class="fb ${res.resultado}"><b>${rot}</b> Nota do conceito: ${res.nota} (${esc(res.status)}).` +
+    (res.explicacao ? `<br>${esc(res.explicacao)}` : "") + `</div>` +
+    (res.resultado === "correta" ? `<div class="row"><button class="pri" id="seg">Próxima questão</button></div>` : "");
+  if (res.resultado === "correta") { $("enviar").disabled = true; $("dica").disabled = true; $("seg").onclick = proxima; $("seg").focus(); }
+  desenharPainel(await api("/painel/" + encodeURIComponent(aluno)));
+}
+
+function desenharPainel(p) {
+  const cor = { "dominado": "var(--ok)", "em progresso": "var(--warn)", "iniciante": "#9ca3af" };
+  $("painel").innerHTML = p.map((c) => `<div class="conc">${esc(c.conceito)}<span class="tag">${c.nota}</span>
+    <div class="bar"><i style="width:${c.nota}%;background:${cor[c.status]}"></i></div></div>`).join("");
+}
+
+telaNome();
+</script>
+</body>
+</html>
