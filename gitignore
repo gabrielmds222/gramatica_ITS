@@ -1,0 +1,25 @@
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Variáveis de ambiente e chaves (nunca versionar)
+.env
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (caso o front use JavaScript)
+node_modules/
+dist/

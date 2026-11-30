@@ -1,0 +1,642 @@
+{
+ "conceitos": [
+  {
+   "id": 1,
+   "codigo": "C1",
+   "nome": "Flexão do verbo (número e pessoa)",
+   "nivel": 0
+  },
+  {
+   "id": 2,
+   "codigo": "C2",
+   "nome": "Sujeito e predicado",
+   "nivel": 0
+  },
+  {
+   "id": 3,
+   "codigo": "C3",
+   "nome": "Núcleo do sujeito",
+   "nivel": 1
+  },
+  {
+   "id": 4,
+   "codigo": "C4",
+   "nome": "Concordância básica",
+   "nivel": 2
+  },
+  {
+   "id": 5,
+   "codigo": "C5",
+   "nome": "Termos entre sujeito e verbo",
+   "nivel": 3
+  },
+  {
+   "id": 6,
+   "codigo": "C6",
+   "nome": "Sujeito posposto",
+   "nivel": 3
+  },
+  {
+   "id": 7,
+   "codigo": "C7",
+   "nome": "Sujeito composto",
+   "nivel": 3
+  },
+  {
+   "id": 8,
+   "codigo": "C8",
+   "nome": "Sujeito coletivo",
+   "nivel": 3
+  },
+  {
+   "id": 9,
+   "codigo": "C9",
+   "nome": "Partitivas e porcentagens",
+   "nivel": 4
+  },
+  {
+   "id": 10,
+   "codigo": "C10",
+   "nome": "Relativos \"que\" e \"quem\"",
+   "nivel": 3
+  },
+  {
+   "id": 11,
+   "codigo": "C11",
+   "nome": "Sujeito composto com pessoas diferentes",
+   "nivel": 4
+  },
+  {
+   "id": 12,
+   "codigo": "C12",
+   "nome": "Orações sem sujeito (haver/fazer)",
+   "nivel": 3
+  },
+  {
+   "id": 13,
+   "codigo": "C13",
+   "nome": "Locução verbal impessoal",
+   "nivel": 4
+  },
+  {
+   "id": 14,
+   "codigo": "C14",
+   "nome": "Voz passiva sintética",
+   "nivel": 4
+  },
+  {
+   "id": 15,
+   "codigo": "C15",
+   "nome": "Índice de indeterminação do sujeito",
+   "nivel": 5
+  }
+ ],
+ "pre_requisitos": [
+  {
+   "conceito": 3,
+   "requisito": 2
+  },
+  {
+   "conceito": 4,
+   "requisito": 1
+  },
+  {
+   "conceito": 4,
+   "requisito": 3
+  },
+  {
+   "conceito": 5,
+   "requisito": 4
+  },
+  {
+   "conceito": 6,
+   "requisito": 4
+  },
+  {
+   "conceito": 7,
+   "requisito": 4
+  },
+  {
+   "conceito": 8,
+   "requisito": 4
+  },
+  {
+   "conceito": 10,
+   "requisito": 4
+  },
+  {
+   "conceito": 12,
+   "requisito": 4
+  },
+  {
+   "conceito": 9,
+   "requisito": 8
+  },
+  {
+   "conceito": 11,
+   "requisito": 7
+  },
+  {
+   "conceito": 13,
+   "requisito": 12
+  },
+  {
+   "conceito": 14,
+   "requisito": 6
+  },
+  {
+   "conceito": 15,
+   "requisito": 12
+  },
+  {
+   "conceito": 15,
+   "requisito": 14
+  }
+ ],
+ "diagnostico": [
+  {
+   "conceito": 1,
+   "enunciado": "Complete: \"Nós ___ cedo ao trabalho.\"",
+   "opcoes": [
+    "chego",
+    "chegamos",
+    "chegam",
+    "chega"
+   ],
+   "correta": "chegamos"
+  },
+  {
+   "conceito": 2,
+   "enunciado": "Em \"Os alunos do 3º ano entregaram o trabalho\", qual é o sujeito?",
+   "opcoes": [
+    "entregaram o trabalho",
+    "Os alunos do 3º ano",
+    "o trabalho",
+    "do 3º ano"
+   ],
+   "correta": "Os alunos do 3º ano"
+  },
+  {
+   "conceito": 3,
+   "enunciado": "Em \"Os livros da biblioteca estavam empoeirados\", qual é o núcleo do sujeito?",
+   "opcoes": [
+    "biblioteca",
+    "empoeirados",
+    "livros",
+    "estavam"
+   ],
+   "correta": "livros"
+  },
+  {
+   "conceito": 4,
+   "enunciado": "Complete: \"As crianças ___ no parque.\"",
+   "opcoes": [
+    "brincou",
+    "brincaram",
+    "brincava",
+    "brincarei"
+   ],
+   "correta": "brincaram"
+  },
+  {
+   "conceito": 5,
+   "enunciado": "Complete: \"O preço dos livros ___ ontem.\"",
+   "opcoes": [
+    "aumentaram",
+    "aumentou",
+    "aumentamos",
+    "aumentarão"
+   ],
+   "correta": "aumentou"
+  },
+  {
+   "conceito": 6,
+   "enunciado": "Complete: \"Ontem ___ os convidados.\"",
+   "opcoes": [
+    "chegou",
+    "chegaram",
+    "chegava",
+    "chegara"
+   ],
+   "correta": "chegaram"
+  },
+  {
+   "conceito": 7,
+   "enunciado": "Complete: \"Pedro e Maria ___ ao cinema.\"",
+   "opcoes": [
+    "foi",
+    "fui",
+    "foram",
+    "fomos"
+   ],
+   "correta": "foram"
+  },
+  {
+   "conceito": 8,
+   "enunciado": "Complete: \"A multidão ___ a rua.\"",
+   "opcoes": [
+    "invadiram",
+    "invadiu",
+    "invadimos",
+    "invadi"
+   ],
+   "correta": "invadiu"
+  },
+  {
+   "conceito": 12,
+   "enunciado": "Complete: \"___ muitas pessoas na fila.\"",
+   "opcoes": [
+    "Haviam",
+    "Havia",
+    "Houveram",
+    "Existia"
+   ],
+   "correta": "Havia"
+  },
+  {
+   "conceito": 14,
+   "enunciado": "Complete: \"___ sapatos nesta oficina.\"",
+   "opcoes": [
+    "Conserta-se",
+    "Consertam-se",
+    "Consertamos-se",
+    "Consertar-se"
+   ],
+   "correta": "Consertam-se"
+  }
+ ],
+ "chat": [
+  {
+   "conceito": 1,
+   "enunciado": "Complete: \"Eles ___ (ver) o resultado ontem.\"",
+   "gabarito": "viram",
+   "aceitas": [],
+   "criterio_parcial": "escreveu uma forma de ver, mas no tempo ou na pessoa errados",
+   "dicas": [
+    "Identifique quem pratica a ação: é uma ou mais pessoas?",
+    "O sujeito \"Eles\" é 3ª pessoa do plural e a ação é do passado.",
+    "Pretérito perfeito de \"ver\", 3ª pessoa do plural: v_ _am."
+   ]
+  },
+  {
+   "conceito": 1,
+   "enunciado": "Complete: \"Nós ___ (fazer) o trabalho ontem.\"",
+   "gabarito": "fizemos",
+   "aceitas": [],
+   "criterio_parcial": "usou \"fazer\" no tempo errado ou na pessoa errada",
+   "dicas": [
+    "Quem fez? Qual é a pessoa do verbo?",
+    "\"Nós\" pede 1ª pessoa do plural, no passado.",
+    "Pretérito perfeito de \"fazer\": fiz, fizeste, fez, ___, fizestes, fizeram."
+   ]
+  },
+  {
+   "conceito": 2,
+   "enunciado": "Em \"Os jogadores cansados saíram de campo\", qual é o predicado?",
+   "gabarito": "saíram de campo",
+   "aceitas": [
+    "saíram de campo."
+   ],
+   "criterio_parcial": "disse apenas \"saíram\"",
+   "dicas": [
+    "O predicado é o que se declara sobre o sujeito.",
+    "Primeiro ache o sujeito (quem saiu?). O predicado é o resto.",
+    "O sujeito é \"Os jogadores cansados\". Tudo o que vem depois é o predicado."
+   ]
+  },
+  {
+   "conceito": 2,
+   "enunciado": "Em \"Chegaram atrasados os convidados\", qual é o sujeito?",
+   "gabarito": "os convidados",
+   "aceitas": [
+    "Os convidados"
+   ],
+   "criterio_parcial": "disse \"convidados\" sem o artigo, ou \"atrasados os convidados\"",
+   "dicas": [
+    "Pergunte ao verbo: quem chegou?",
+    "O sujeito nem sempre vem antes do verbo.",
+    "Quem chegou atrasado? Os convidados."
+   ]
+  },
+  {
+   "conceito": 3,
+   "enunciado": "Em \"A professora de matemática das turmas B chegou\", qual é o núcleo do sujeito?",
+   "gabarito": "professora",
+   "aceitas": [
+    "A professora"
+   ],
+   "criterio_parcial": "citou \"matemática\" ou \"turmas\"",
+   "dicas": [
+    "O núcleo é a palavra principal do sujeito, a que o verbo acompanha.",
+    "Quem chegou: a professora, a matemática ou as turmas?",
+    "O núcleo é \"professora\"; \"de matemática das turmas B\" apenas a especifica."
+   ]
+  },
+  {
+   "conceito": 3,
+   "enunciado": "Em \"As caixas de papelão chegaram\", qual é o núcleo do sujeito?",
+   "gabarito": "caixas",
+   "aceitas": [
+    "As caixas"
+   ],
+   "criterio_parcial": "citou \"papelão\"",
+   "dicas": [
+    "Procure a palavra que o verbo \"chegaram\" acompanha.",
+    "O que chegou: caixas ou papelão?",
+    "Núcleo: caixas. \"de papelão\" apenas diz de que material são."
+   ]
+  },
+  {
+   "conceito": 4,
+   "enunciado": "Corrija: \"As meninas chegou cedo.\"",
+   "gabarito": "As meninas chegaram cedo.",
+   "aceitas": [],
+   "criterio_parcial": "mudou o verbo mas errou outra parte da frase",
+   "dicas": [
+    "O verbo deve concordar com o sujeito em número.",
+    "O sujeito é \"As meninas\": singular ou plural?",
+    "Sujeito plural pede verbo plural: chegaram."
+   ]
+  },
+  {
+   "conceito": 4,
+   "enunciado": "Corrija: \"O aluno estudaram bastante.\"",
+   "gabarito": "O aluno estudou bastante.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu o verbo mas alterou o sujeito sem necessidade (aceitável se ficou coerente)",
+   "dicas": [
+    "Compare o número do sujeito com o do verbo.",
+    "\"O aluno\" está no singular.",
+    "Verbo no singular: estudou."
+   ]
+  },
+  {
+   "conceito": 5,
+   "enunciado": "Corrija: \"O preço das passagens aumentaram.\"",
+   "gabarito": "O preço das passagens aumentou.",
+   "aceitas": [],
+   "criterio_parcial": "identificou o erro mas não corrigiu o verbo",
+   "dicas": [
+    "Quem aumentou: o preço ou as passagens?",
+    "O verbo concorda com o núcleo do sujeito, não com o termo mais próximo.",
+    "Núcleo \"preço\" (singular): aumentou."
+   ]
+  },
+  {
+   "conceito": 5,
+   "enunciado": "Corrija: \"A qualidade dos produtos, apesar dos preços baixos, pioraram.\"",
+   "gabarito": "A qualidade dos produtos, apesar dos preços baixos, piorou.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu o verbo para outra forma incorreta",
+   "dicas": [
+    "Ignore o que está entre vírgulas e ache o núcleo.",
+    "O núcleo é \"qualidade\".",
+    "Singular: piorou."
+   ]
+  },
+  {
+   "conceito": 6,
+   "enunciado": "Corrija: \"Chegou ontem os documentos.\"",
+   "gabarito": "Chegaram ontem os documentos.",
+   "aceitas": [],
+   "criterio_parcial": "percebeu o erro mas manteve o verbo no singular",
+   "dicas": [
+    "Mesmo antes do sujeito, o verbo concorda com ele.",
+    "Quem chegou? Os documentos.",
+    "Sujeito plural: chegaram."
+   ]
+  },
+  {
+   "conceito": 6,
+   "enunciado": "Corrija: \"Faltou aos alunos as apostilas.\"",
+   "gabarito": "Faltaram aos alunos as apostilas.",
+   "aceitas": [],
+   "criterio_parcial": "alterou a frase, mas manteve o verbo no singular",
+   "dicas": [
+    "Procure o sujeito: o que faltou?",
+    "O sujeito é \"as apostilas\", que vem depois do verbo.",
+    "Plural: faltaram."
+   ]
+  },
+  {
+   "conceito": 7,
+   "enunciado": "Corrija: \"O diretor e a coordenadora chegou.\"",
+   "gabarito": "O diretor e a coordenadora chegaram.",
+   "aceitas": [],
+   "criterio_parcial": "percebeu o erro mas manteve o verbo no singular",
+   "dicas": [
+    "Quantas pessoas formam o sujeito?",
+    "Dois núcleos ligados por \"e\".",
+    "Sujeito composto pede plural: chegaram."
+   ]
+  },
+  {
+   "conceito": 7,
+   "enunciado": "Corrija: \"A fome e a sede o dominava.\"",
+   "gabarito": "A fome e a sede o dominavam.",
+   "aceitas": [
+    "A fome e a sede dominavam-no."
+   ],
+   "criterio_parcial": "alterou outra parte da frase sem corrigir o verbo",
+   "dicas": [
+    "Quantos núcleos há no sujeito?",
+    "\"A fome\" e \"a sede\" formam um sujeito composto.",
+    "Plural: dominavam."
+   ]
+  },
+  {
+   "conceito": 8,
+   "enunciado": "Corrija: \"A turma resolveram o exercício.\"",
+   "gabarito": "A turma resolveu o exercício.",
+   "aceitas": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "dicas": [
+    "Olhe a forma da palavra \"turma\": singular ou plural?",
+    "Coletivo no singular concorda com o verbo no singular.",
+    "Singular: resolveu."
+   ]
+  },
+  {
+   "conceito": 8,
+   "enunciado": "Corrija: \"O bando de aves voaram.\"",
+   "gabarito": "O bando de aves voou.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu o verbo para outra forma incorreta",
+   "dicas": [
+    "Qual é o núcleo do sujeito: bando ou aves?",
+    "O núcleo é \"bando\" (coletivo, singular).",
+    "Singular: voou."
+   ]
+  },
+  {
+   "conceito": 9,
+   "enunciado": "Corrija: \"Dez por cento dos candidatos desistiu.\"",
+   "gabarito": "Dez por cento dos candidatos desistiram.",
+   "aceitas": [],
+   "criterio_parcial": "manteve o verbo no singular",
+   "dicas": [
+    "Quando a porcentagem vem seguida de substantivo, o verbo pode concordar com ele.",
+    "Qual é o substantivo plural que acompanha a porcentagem?",
+    "\"dos candidatos\" está no plural: desistiram."
+   ]
+  },
+  {
+   "conceito": 9,
+   "enunciado": "Complete: \"A maioria dos alunos ___ (chegar) atrasada.\"",
+   "gabarito": "chegou",
+   "aceitas": [
+    "chegaram"
+   ],
+   "criterio_parcial": "escreveu o verbo em outro tempo",
+   "dicas": [
+    "Com a expressão partitiva, a norma admite duas concordâncias.",
+    "Concorde com \"maioria\" (singular) ou com \"alunos\" (plural).",
+    "Aceitas: chegou ou chegaram."
+   ]
+  },
+  {
+   "conceito": 10,
+   "enunciado": "Complete: \"Fui eu que ___ (resolver) o problema.\"",
+   "gabarito": "resolvi",
+   "aceitas": [],
+   "criterio_parcial": "usou a 3ª pessoa (resolveu)",
+   "dicas": [
+    "O verbo concorda com o pronome que o \"que\" substitui.",
+    "O \"que\" retoma \"eu\".",
+    "1ª pessoa do singular: resolvi."
+   ]
+  },
+  {
+   "conceito": 10,
+   "enunciado": "Complete: \"São os professores que ___ (corrigir) as provas.\"",
+   "gabarito": "corrigem",
+   "aceitas": [],
+   "criterio_parcial": "usou o singular (corrige)",
+   "dicas": [
+    "A que o \"que\" se refere?",
+    "O \"que\" retoma \"os professores\" (plural).",
+    "Plural: corrigem."
+   ]
+  },
+  {
+   "conceito": 11,
+   "enunciado": "Complete: \"Eu e você ___ (ir) ao show.\"",
+   "gabarito": "vamos",
+   "aceitas": [],
+   "criterio_parcial": "usou 3ª pessoa (vão)",
+   "dicas": [
+    "Quando há 1ª pessoa no sujeito composto, ela prevalece.",
+    "\"Eu\" é 1ª pessoa; \"você\", 3ª.",
+    "1ª pessoa do plural: vamos."
+   ]
+  },
+  {
+   "conceito": 11,
+   "enunciado": "Complete: \"Ela e eu ___ (viajar) juntos.\"",
+   "gabarito": "viajamos",
+   "aceitas": [],
+   "criterio_parcial": "usou 3ª pessoa (viajam)",
+   "dicas": [
+    "Identifique as pessoas do discurso no sujeito composto.",
+    "\"Ela\" é 3ª pessoa; \"eu\", 1ª.",
+    "A 1ª pessoa prevalece: viajamos."
+   ]
+  },
+  {
+   "conceito": 12,
+   "enunciado": "Corrija: \"Fazem dois anos que moro aqui.\"",
+   "gabarito": "Faz dois anos que moro aqui.",
+   "aceitas": [],
+   "criterio_parcial": "percebeu o erro mas não corrigiu o verbo",
+   "dicas": [
+    "Esse \"fazer\" indica tempo decorrido.",
+    "Verbo sem sujeito fica na 3ª pessoa do singular.",
+    "Singular: faz."
+   ]
+  },
+  {
+   "conceito": 12,
+   "enunciado": "Corrija: \"Haviam muitos alunos na sala.\"",
+   "gabarito": "Havia muitos alunos na sala.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu para outra forma incorreta",
+   "dicas": [
+    "\"Haver\" com sentido de existir não tem sujeito.",
+    "\"Muitos alunos\" é objeto, não sujeito.",
+    "Singular: havia."
+   ]
+  },
+  {
+   "conceito": 13,
+   "enunciado": "Corrija: \"Devem haver muitas soluções.\"",
+   "gabarito": "Deve haver muitas soluções.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu só \"haver\", mantendo o auxiliar no plural",
+   "dicas": [
+    "Em locução com \"haver\" impessoal, o auxiliar também fica invariável.",
+    "\"Muitas soluções\" não é sujeito.",
+    "Auxiliar no singular: deve haver."
+   ]
+  },
+  {
+   "conceito": 13,
+   "enunciado": "Corrija: \"Vão fazer dois anos que não nos vemos.\"",
+   "gabarito": "Vai fazer dois anos que não nos vemos.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu só um dos verbos",
+   "dicas": [
+    "O verbo \"fazer\" indica tempo e não tem sujeito.",
+    "O auxiliar acompanha o verbo impessoal.",
+    "Singular: vai fazer."
+   ]
+  },
+  {
+   "conceito": 14,
+   "enunciado": "Corrija: \"Vende-se casas nesta rua.\"",
+   "gabarito": "Vendem-se casas nesta rua.",
+   "aceitas": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "dicas": [
+    "Nessa construção, \"casas\" é o sujeito (passiva sintética).",
+    "O verbo concorda com \"casas\".",
+    "Plural: vendem-se."
+   ]
+  },
+  {
+   "conceito": 14,
+   "enunciado": "Corrija: \"Aluga-se apartamentos.\"",
+   "gabarito": "Alugam-se apartamentos.",
+   "aceitas": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "dicas": [
+    "Quem é alugado? Os apartamentos.",
+    "\"Apartamentos\" é o sujeito paciente.",
+    "Plural: alugam-se."
+   ]
+  },
+  {
+   "conceito": 15,
+   "enunciado": "Corrija: \"Precisam-se de funcionários.\"",
+   "gabarito": "Precisa-se de funcionários.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu para outra forma incorreta",
+   "dicas": [
+    "\"de funcionários\" é preposicionado, logo não é sujeito.",
+    "Com verbo que pede preposição, o sujeito é indeterminado.",
+    "Singular com \"se\": precisa-se."
+   ]
+  },
+  {
+   "conceito": 15,
+   "enunciado": "Corrija: \"Tratam-se de questões importantes.\"",
+   "gabarito": "Trata-se de questões importantes.",
+   "aceitas": [],
+   "criterio_parcial": "corrigiu para outra forma incorreta",
+   "dicas": [
+    "\"Tratar-se de\" pede preposição.",
+    "\"de questões importantes\" não é sujeito.",
+    "Singular: trata-se."
+   ]
+  }
+ ]
+}
