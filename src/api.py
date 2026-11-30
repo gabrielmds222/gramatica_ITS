@@ -1,7 +1,9 @@
 """API opcional para um front em qualquer linguagem.
 Rodar na raiz do repo:  uvicorn src.api:app --reload
 Documentação interativa em http://127.0.0.1:8000/docs"""
+from pathlib import Path
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from src.tutor import Tutor
@@ -9,6 +11,14 @@ from src.tutor import Tutor
 app = FastAPI(title="ITS de Gramática")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 tutor = Tutor()
+
+
+WEB = Path(__file__).resolve().parent.parent / "web" / "index.html"
+
+
+@app.get("/", include_in_schema=False)
+def pagina():
+    return FileResponse(WEB)
 
 
 class RespDiag(BaseModel):
