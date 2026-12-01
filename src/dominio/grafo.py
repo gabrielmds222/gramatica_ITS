@@ -1,4 +1,3 @@
-"""Modelo de domínio: conceitos e pré-requisitos (o grafo)."""
 import json
 from src.config import DOMINIO_JSON
 
@@ -28,7 +27,7 @@ class Grafo:
         return list(self._dep[cid])
 
     def validar(self):
-        """Garante que o grafo não tem ciclos (ordenação topológica)."""
+
         grau = {i: len(r) for i, r in self._req.items()}
         fila = [i for i, g in grau.items() if g == 0]
         visitados = 0

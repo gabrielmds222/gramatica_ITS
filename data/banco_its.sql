@@ -41,7 +41,7 @@ CREATE TABLE dica (
 -- ---------- 2. MODELO DE ALUNO ----------
 CREATE TABLE aluno (
   id   INTEGER PRIMARY KEY,
-  nome TEXT NOT NULL
+  nome TEXT NOT NULL UNIQUE
 );
 
 CREATE TABLE nota_conceito (
@@ -72,6 +72,8 @@ CREATE TABLE evento (
   sessao_id    INTEGER NOT NULL REFERENCES sessao(id),
   conceito_id  INTEGER NOT NULL REFERENCES conceito(id),
   questao_id   INTEGER REFERENCES questao(id),
+  questao_cod  TEXT,                       -- código da questão no dominio.json (ex.: Q7, D3)
+  concluida    INTEGER NOT NULL DEFAULT 0, -- 1 = a questão de chat foi encerrada (acertou ou desistiu)
   tipo_evento  TEXT NOT NULL REFERENCES regra_pontuacao(tipo_evento),
   dicas_usadas INTEGER NOT NULL DEFAULT 0 CHECK (dicas_usadas BETWEEN 0 AND 3),
   nota_apos    INTEGER,                    -- preenchido pelo trigger

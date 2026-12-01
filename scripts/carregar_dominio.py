@@ -1,5 +1,3 @@
-# Cria o banco a partir de data/banco_its.sql e carrega data/dominio.json
-# Uso (na raiz do repo): python scripts/carregar_dominio.py its.db
 import json, sqlite3, sys
 from pathlib import Path
 DATA=Path(__file__).resolve().parent.parent/"data"

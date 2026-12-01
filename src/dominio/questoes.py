@@ -1,5 +1,6 @@
 """Banco de questões: diagnóstico, questões de chat e dicas."""
 import json
+import random
 from src.config import DOMINIO_JSON, MAX_DICAS
 
 
@@ -16,17 +17,29 @@ class BancoQuestoes:
 
     def diagnostico(self):
         """As 10 questões de múltipla escolha, em ordem de conceito."""
-        return [dict(q) for q in self._diag]
+        out = []
+        for q in self._diag:
+            q = dict(q)
+            q["opcoes"] = random.sample(q["opcoes"], len(q["opcoes"]))  # alternativas em ordem aleatória
+            out.append(q)
+        return out
 
     def conceitos_do_diagnostico(self):
         return [q["conceito"] for q in self._diag]
 
-    def proxima(self, conceito, ja_feitas=()):
-        """Próxima questão de chat do conceito que ainda não foi feita (ou None)."""
-        for q in self._chat:
-            if q["conceito"] == conceito and q["id"] not in set(ja_feitas):
-                return q
-        return None
+    def proxima(self, conceito, ja_feitas=(), aleatorio=True):
+        """Questão de chat do conceito que ainda não foi feita (sorteada; ou None)."""
+        feitas = set(ja_feitas)
+        livres = [q for q in self._chat if q["conceito"] == conceito and q["id"] not in feitas]
+        if not livres:
+            return None
+        return random.choice(livres) if aleatorio else livres[0]
+
+    def qualquer(self, conceito, evitar=None):
+        """Qualquer questão de chat do conceito (para repetir quando o aluno já viu todas)."""
+        todas = [q for q in self._chat if q["conceito"] == conceito]
+        outras = [q for q in todas if q["id"] != evitar] or todas
+        return random.choice(outras) if outras else None
 
     def dica(self, qid, n):
         """Dica n (1 a 3) da questão; da mais geral à mais específica."""

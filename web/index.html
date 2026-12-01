@@ -35,6 +35,8 @@
   .bar2 { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
   .link { background:none; border:none; color:var(--mut); font-size:13px; text-decoration:underline; padding:4px; cursor:pointer; }
   .big { font-size:22px; margin:10px 0; }
+  .tab { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; }
+  .tab th, .tab td { text-align:left; padding:6px 4px; border-bottom:1px solid var(--bd); }
 </style>
 </head>
 <body>
@@ -56,20 +58,30 @@ async function api(path, opts) {
 const post = (path, body) => api(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
 const painelDe = () => api("/painel/" + encodeURIComponent(aluno));
 
-function telaNome() {
+async function telaNome() {
+  let lista = [];
+  try { lista = await api("/alunos"); } catch (e) {}
+  const tabela = lista.length ? `<h2 style="margin-top:22px">Alunos cadastrados</h2>
+    <div class="mut">Clique para continuar de onde parou.</div>
+    <table class="tab"><tr><th>Aluno</th><th>Dominados</th><th>Média</th><th></th></tr>` +
+    lista.map((a, i) => `<tr><td>${esc(a.nome)}</td><td>${a.dominados}/${a.total}</td><td>${a.media}</td>
+      <td><button class="link" data-i="${i}">Continuar</button></td></tr>`).join("") + `</table>` : "";
   $("area").innerHTML = `<h2>Bem-vindo!</h2><p class="mut">Você vai responder um diagnóstico rápido e depois praticar com frases. Pode pausar quando quiser.</p>
-    <input type="text" id="nome" placeholder="Seu nome"><div class="row"><button class="pri" id="ok">Começar</button></div>`;
+    <input type="text" id="nome" placeholder="Seu nome" maxlength="40"><div class="row"><button class="pri" id="ok">Começar</button></div>` + tabela;
   $("ok").onclick = iniciar;
   $("nome").onkeydown = (e) => { if (e.key === "Enter") iniciar(); };
+  document.querySelectorAll("button[data-i]").forEach((b) => b.onclick = () => { $("nome").value = lista[+b.dataset.i].nome; iniciar(); });
   $("nome").focus();
 }
 
 async function iniciar() {
   aluno = $("nome").value.trim();
   if (!aluno) return;
+  const perfil = await api("/aluno/" + encodeURIComponent(aluno));
   const p = await painelDe();
   desenharPainel(p);
-  if (p.every((c) => c.nota === 0)) telaDiagnostico(); else proxima();
+  respondidas = 0; conceitoAtual = null;
+  if (!perfil.fez_diagnostico) telaDiagnostico(); else proxima();
 }
 
 async function telaDiagnostico() {
@@ -120,9 +132,10 @@ async function encerrar() {
   desenharPainel(p);
   const dom = p.filter((c) => c.status === "dominado").length;
   $("area").innerHTML = `<h2>Até a próxima!</h2><p class="big">Você domina ${dom} de ${p.length} conceitos.</p>
-    <p class="mut">Seu progresso está salvo enquanto o servidor estiver ligado. Para voltar, entre com o mesmo nome.</p>
-    <div class="row"><button class="pri" id="volta">Voltar a praticar</button></div>`;
+    <p class="mut">Seu progresso fica salvo no banco de dados. Para voltar depois, escolha seu nome na lista inicial.</p>
+    <div class="row"><button class="pri" id="volta">Voltar a praticar</button><button id="trocar">Trocar de aluno</button></div>`;
   $("volta").onclick = () => { respondidas = 0; proxima("continuar"); };
+  $("trocar").onclick = telaNome;
 }
 
 function mostrarQuestao(p) {

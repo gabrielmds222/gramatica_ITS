@@ -16,6 +16,11 @@ src/
 tests/                 testes automatizados
 ```
 
+## Banco de dados e progresso
+O progresso dos alunos fica salvo em `its.db` (SQLite, criado sozinho a partir de `data/banco_its.sql` na primeira execução).
+Reiniciar o servidor não apaga nada. Para zerar tudo, apague o arquivo `its.db`.
+`GET /alunos` lista o progresso de todos; a página inicial também mostra a lista.
+
 ## Como rodar
 ```
 pip install -r requirements.txt

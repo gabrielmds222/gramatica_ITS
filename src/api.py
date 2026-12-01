@@ -1,16 +1,14 @@
-"""API opcional para um front em qualquer linguagem.
-Rodar na raiz do repo:  uvicorn src.api:app --reload
-Documentação interativa em http://127.0.0.1:8000/docs"""
 from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from src.tutor import Tutor
+from src.aluno.modelo_aluno_sqlite import ModeloAlunoSQLite
 
 app = FastAPI(title="ITS de Gramática")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
-tutor = Tutor()
+tutor = Tutor(ModeloAlunoSQLite())  # progresso salvo em its.db
 
 
 WEB = Path(__file__).resolve().parent.parent / "web" / "index.html"
@@ -23,7 +21,7 @@ def pagina():
 
 class RespDiag(BaseModel):
     aluno: str
-    respostas: dict  # {"D1": "chegamos", ...}
+    respostas: dict
 
 
 class RespChat(BaseModel):
@@ -65,6 +63,21 @@ def dica(aluno: str, questao_id: str, n: int):
 @app.post("/responder")
 def responder(r: RespChat):
     return tutor.responder(r.aluno, r.questao_id, r.resposta, r.dicas_usadas)
+
+
+@app.post("/desistir")
+def desistir(r: RespChat):
+    return tutor.desistir(r.aluno, r.questao_id, r.dicas_usadas)
+
+
+@app.get("/aluno/{aluno}")
+def perfil(aluno: str):
+    return tutor.perfil(aluno)
+
+
+@app.get("/alunos")
+def alunos():
+    return tutor.alunos()
 
 
 @app.get("/painel/{aluno}")

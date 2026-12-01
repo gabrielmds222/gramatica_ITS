@@ -1,5 +1,3 @@
-# Uso (na raiz do repo): python scripts/gerar_dominio.py
-# Gera data/dominio.json: conceitos, pré-requisitos, diagnóstico (10) e questões de chat (2 por conceito, 3 dicas cada)
 import json
 from pathlib import Path
 DATA=Path(__file__).resolve().parent.parent/"data"
