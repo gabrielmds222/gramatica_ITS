@@ -1,3 +1,5 @@
+# Uso (na raiz do repo): python scripts/gerar_dominio.py
+# Gera data/dominio.json: conceitos, pré-requisitos, diagnóstico (10) e questões de chat (8 por conceito, 3 dicas cada)
 import json
 from pathlib import Path
 DATA=Path(__file__).resolve().parent.parent/"data"
@@ -90,6 +92,69 @@ chat += [
  (15,"Corrija: \"Vivem-se bem nesta cidade.\"","Vive-se bem nesta cidade.",[],"corrigiu para outra forma incorreta",["\"Viver\" é verbo intransitivo, sem sujeito.","Não há termo para o verbo concordar.","Singular com \"se\": vive-se."]),
 ]
 
+chat += [
+ (1,"Complete: \"Tu ___ (saber) a resposta agora.\"","sabes",[],"escreveu uma forma de saber, mas em outra pessoa ou tempo",["Identifique quem sabe e em que tempo.","\"Tu\" é 2ª pessoa do singular e \"agora\" indica presente.","Presente de \"saber\", 2ª pessoa do singular: sab_s."]),
+ (1,"Complete: \"As alunas ___ (trazer) os cadernos agora.\"","trazem",[],"escreveu uma forma de trazer, mas em outra pessoa ou tempo",["Identifique quem traz e em que tempo.","\"As alunas\" é 3ª pessoa do plural e \"agora\" indica presente.","Presente de \"trazer\", 3ª pessoa do plural: traz_m."]),
+ (1,"Complete: \"Nós ___ (vir) ontem à festa.\"","viemos",[],"escreveu uma forma de vir, mas em outra pessoa ou tempo",["Identifique quem veio e quando.","\"Nós\" é 1ª pessoa do plural e \"ontem\" pede pretérito perfeito.","Pretérito perfeito de \"vir\", 1ª pessoa do plural: viem_s."]),
+ (1,"Complete: \"Eles não ___ (poder) sair ontem.\"","puderam",[],"escreveu uma forma de poder, mas em outra pessoa ou tempo",["Identifique quem não pôde e quando.","\"Eles\" é 3ª pessoa do plural e \"ontem\" pede pretérito perfeito.","Pretérito perfeito de \"poder\", 3ª pessoa do plural: pud_ram."]),
+ (2,"Em \"Faltam três dias para a prova\", qual é o sujeito?","três dias",["Três dias"],"disse apenas \"dias\"",["Pergunte ao verbo: o que falta?","O sujeito nem sempre vem antes do verbo.","O que falta? \"três dias\"."]),
+ (2,"Em \"O vento forte derrubou as árvores\", qual é o predicado?","derrubou as árvores",["derrubou as árvores."],"disse apenas \"derrubou\"",["O predicado é o que se declara sobre o sujeito.","Ache primeiro o sujeito: quem derrubou as árvores?","O sujeito é \"O vento forte\". O predicado é o resto."]),
+ (2,"Em \"Muitos turistas visitam a cidade\", qual é o sujeito?","muitos turistas",["Muitos turistas"],"disse apenas \"turistas\"",["Pergunte ao verbo: quem visita a cidade?","O sujeito é quem pratica a ação.","Quem visita? \"muitos turistas\"."]),
+ (2,"Em \"Hoje, o prefeito inaugurou a ponte\", qual é o sujeito?","o prefeito",["O prefeito"],"disse apenas \"prefeito\"",["Pergunte ao verbo: quem inaugurou?","\"Hoje\" indica o tempo e não é o sujeito.","Quem inaugurou a ponte? \"o prefeito\"."]),
+ (3,"Em \"O barulho das obras incomodou os moradores\", qual é o núcleo do sujeito?","barulho",["O barulho"],"citou \"obras\" ou \"moradores\"",["O núcleo é a palavra principal do sujeito, a que o verbo acompanha.","O que incomodou: o barulho ou as obras?","Núcleo: barulho. \"das obras\" apenas o especifica."]),
+ (3,"Em \"As ideias do novo gerente agradaram à equipe\", qual é o núcleo do sujeito?","ideias",["As ideias"],"citou \"gerente\" ou \"equipe\"",["Procure a palavra que o verbo \"agradaram\" acompanha.","O que agradou: as ideias ou o gerente?","Núcleo: ideias."]),
+ (3,"Em \"O sabor dos doces caseiros conquistou os clientes\", qual é o núcleo do sujeito?","sabor",["O sabor"],"citou \"doces\" ou \"caseiros\"",["O núcleo é a palavra com a qual o verbo concorda.","O que conquistou os clientes: o sabor ou os doces?","Núcleo: sabor."]),
+ (3,"Em \"Uma lista de exigências foi entregue ao diretor\", qual é o núcleo do sujeito?","lista",["Uma lista"],"citou \"exigências\" ou \"diretor\"",["Ache o que foi entregue.","O que foi entregue: a lista ou as exigências?","Núcleo: lista."]),
+ (4,"Corrija: \"Os cachorros latiu a noite toda.\"","Os cachorros latiram a noite toda.",[],"corrigiu o verbo para outra forma incorreta",["O verbo deve concordar com o sujeito em número.","\"Os cachorros\" está no plural.","Plural: latiram."]),
+ (4,"Corrija: \"O motorista pararam no sinal.\"","O motorista parou no sinal.",[],"manteve o verbo no plural",["Compare o número do sujeito com o do verbo.","\"O motorista\" está no singular.","Singular: parou."]),
+ (4,"Corrija: \"Os jogadores treinava todos os dias.\"","Os jogadores treinavam todos os dias.",[],"manteve o verbo no singular",["O verbo deve concordar com o sujeito.","\"Os jogadores\" está no plural.","Plural: treinavam."]),
+ (4,"Corrija: \"A criança sorriram para a câmera.\"","A criança sorriu para a câmera.",[],"manteve o verbo no plural",["Quem sorriu? Veja o número do sujeito.","\"A criança\" está no singular.","Singular: sorriu."]),
+ (5,"Corrija: \"O custo dos materiais subiram bastante.\"","O custo dos materiais subiu bastante.",[],"identificou o erro mas não corrigiu o verbo",["Quem subiu: o custo ou os materiais?","O verbo concorda com o núcleo do sujeito, não com o termo mais próximo.","Núcleo \"custo\" (singular): subiu."]),
+ (5,"Corrija: \"A venda de ingressos, iniciada ontem, terminaram hoje.\"","A venda de ingressos, iniciada ontem, terminou hoje.",[],"corrigiu o verbo para outra forma incorreta",["Ignore o trecho entre vírgulas e ache o núcleo.","O núcleo é \"venda\", no singular.","Singular: terminou."]),
+ (5,"Corrija: \"A entrega das encomendas atrasaram por causa da chuva.\"","A entrega das encomendas atrasou por causa da chuva.",[],"identificou o erro mas não corrigiu o verbo",["O que atrasou: a entrega ou as encomendas?","\"das encomendas\" apenas especifica o núcleo.","Núcleo \"entrega\" (singular): atrasou."]),
+ (5,"Corrija: \"O desempenho dos atletas, apesar das lesões, surpreenderam.\"","O desempenho dos atletas, apesar das lesões, surpreendeu.",[],"corrigiu o verbo para outra forma incorreta",["Ignore os termos entre o sujeito e o verbo.","O núcleo é \"desempenho\".","Singular: surpreendeu."]),
+ (6,"Corrija: \"Surgiu novas oportunidades no mercado.\"","Surgiram novas oportunidades no mercado.",[],"percebeu o erro mas manteve o singular",["Procure o sujeito: o que surgiu?","O sujeito (\"novas oportunidades\") vem depois do verbo.","Plural: surgiram."]),
+ (6,"Corrija: \"Faltou ao evento os convidados de honra.\"","Faltaram ao evento os convidados de honra.",[],"percebeu o erro mas manteve o singular",["Quem faltou? Procure o sujeito.","O sujeito é \"os convidados de honra\", depois do verbo.","Plural: faltaram."]),
+ (6,"Corrija: \"Aconteceu ontem vários acidentes na avenida.\"","Aconteceram ontem vários acidentes na avenida.",[],"percebeu o erro mas manteve o singular",["O que aconteceu? Procure o sujeito.","\"vários acidentes\" é o sujeito, posposto ao verbo.","Plural: aconteceram."]),
+ (6,"Corrija: \"Existe no museu peças muito raras.\"","Existem no museu peças muito raras.",[],"percebeu o erro mas manteve o singular",["O que existe no museu? Procure o sujeito.","O sujeito é \"peças muito raras\", depois do verbo.","Plural: existem."]),
+ (7,"Corrija: \"O professor e os alunos saiu da sala.\"","O professor e os alunos saíram da sala.",[],"manteve o verbo no singular",["Quantos núcleos tem o sujeito?","\"O professor\" e \"os alunos\" formam um sujeito composto.","Plural: saíram."]),
+ (7,"Corrija: \"A chuva e o vento destruiu a plantação.\"","A chuva e o vento destruíram a plantação.",[],"manteve o verbo no singular",["Quantos núcleos tem o sujeito?","Dois núcleos ligados por \"e\".","Plural: destruíram."]),
+ (7,"Corrija: \"Ana, Bruno e Carla viajou ontem.\"","Ana, Bruno e Carla viajaram ontem.",[],"manteve o verbo no singular",["Quantas pessoas formam o sujeito?","Três núcleos: Ana, Bruno e Carla.","Plural: viajaram."]),
+ (7,"Corrija: \"A escola e a biblioteca abre cedo.\"","A escola e a biblioteca abrem cedo.",[],"manteve o verbo no singular",["Quantos núcleos tem o sujeito?","\"A escola\" e \"a biblioteca\" formam um sujeito composto.","Plural: abrem."]),
+ (8,"Corrija: \"A torcida vibraram com o gol.\"","A torcida vibrou com o gol.",[],"manteve o verbo no plural",["\"Torcida\" está no singular ou no plural?","Coletivo no singular pede verbo no singular.","Singular: vibrou."]),
+ (8,"Corrija: \"O grupo discutiram o projeto.\"","O grupo discutiu o projeto.",[],"manteve o verbo no plural",["Olhe a forma da palavra \"grupo\".","O núcleo é um coletivo, no singular.","Singular: discutiu."]),
+ (8,"Corrija: \"A matilha avançaram sobre a presa.\"","A matilha avançou sobre a presa.",[],"manteve o verbo no plural",["\"Matilha\" é um coletivo.","Coletivo no singular pede verbo no singular.","Singular: avançou."]),
+ (8,"Corrija: \"A população decidiram votar.\"","A população decidiu votar.",[],"manteve o verbo no plural",["Qual é o núcleo do sujeito?","\"População\" é um coletivo, no singular.","Singular: decidiu."]),
+ (9,"Complete: \"A maior parte dos funcionários ___ (aprovar) a proposta ontem.\"","aprovou",["aprovaram"],"escreveu o verbo em outro tempo",["Com a expressão partitiva, a norma admite duas concordâncias.","Concorde com \"parte\" (singular) ou com \"funcionários\" (plural).","Singular (aprovou) ou plural (aprovaram)."]),
+ (9,"Complete: \"Trinta por cento dos eleitores ___ (votar) em branco na última eleição.\"","votaram",[],"usou o singular (votou)",["Com porcentagem, o verbo concorda com o substantivo que a segue.","\"dos eleitores\" está no plural.","Plural: votaram."]),
+ (9,"Complete: \"A maioria dos moradores ___ (concordar) com a mudança.\"","concorda",["concordam"],"escreveu o verbo em outro tempo",["Com a expressão partitiva, a norma admite duas concordâncias.","Concorde com \"maioria\" (singular) ou com \"moradores\" (plural).","Singular (concorda) ou plural (concordam)."]),
+ (9,"Complete: \"Metade dos convidados ___ (chegar) ontem.\"","chegou",["chegaram"],"escreveu o verbo em outro tempo",["\"Metade\" é uma expressão partitiva: a norma admite duas concordâncias.","Concorde com \"metade\" (singular) ou com \"convidados\" (plural).","Singular (chegou) ou plural (chegaram)."]),
+ (10,"Complete: \"Somos nós que ___ (cuidar) do jardim.\"","cuidamos",[],"usou a 3ª pessoa (cuidam)",["O \"que\" retoma qual palavra?","O \"que\" retoma \"nós\".","1ª pessoa do plural: cuidamos."]),
+ (10,"Complete: \"Fui eu quem ___ (abrir) a porta.\"","abriu",["abri"],"usou outra forma do verbo",["Com \"quem\", a norma aceita a 3ª pessoa ou a concordância com o antecedente.","O antecedente de \"quem\" é \"eu\".","3ª pessoa (abriu) ou 1ª pessoa (abri)."]),
+ (10,"Complete: \"Foram vocês que ___ (esquecer) os documentos.\"","esqueceram",[],"usou o singular (esqueceu)",["A que o \"que\" se refere?","O \"que\" retoma \"vocês\" (3ª pessoa do plural).","Plural: esqueceram."]),
+ (10,"Complete: \"Sou eu que ___ (pagar) as contas.\"","pago",[],"usou a 3ª pessoa (paga)",["O \"que\" retoma qual palavra?","O \"que\" retoma \"eu\".","1ª pessoa do singular: pago."]),
+ (11,"Complete: \"Você e eu ___ (querer) ajudar.\"","queremos",[],"usou a 3ª pessoa (querem)",["Quando há 1ª pessoa no sujeito composto, ela prevalece.","\"Você\" é 3ª pessoa; \"eu\", 1ª.","1ª pessoa do plural: queremos."]),
+ (11,"Complete: \"Ele e eu ___ (morar) no mesmo bairro.\"","moramos",[],"usou a 3ª pessoa (moram)",["Identifique as pessoas do discurso no sujeito composto.","\"Ele\" é 3ª pessoa; \"eu\", 1ª.","A 1ª pessoa prevalece: moramos."]),
+ (11,"Complete: \"Eu, tu e ela ___ (ir) à praia ontem.\"","fomos",[],"usou outra pessoa",["Observe as pessoas que formam o sujeito.","Há \"eu\" (1ª pessoa) no sujeito, e ela prevalece.","Pretérito perfeito de \"ir\", 1ª pessoa do plural: fomos."]),
+ (11,"Complete: \"Eu e meus irmãos ___ (acordar) cedo.\"","acordamos",[],"usou a 3ª pessoa (acordam)",["Observe as pessoas que formam o sujeito.","\"Eu\" (1ª pessoa) e \"meus irmãos\" (3ª pessoa).","A 1ª pessoa prevalece: acordamos."]),
+ (12,"Complete: \"___ (Haver) várias dúvidas sobre o conteúdo na aula de ontem.\"","Houve",["Havia"],"usou o verbo no plural (Houveram ou Haviam)",["\"Haver\" com sentido de existir ou ocorrer não tem sujeito.","\"várias dúvidas\" é objeto, não sujeito.","Fica no singular: houve (ou havia)."]),
+ (12,"Complete: \"___ (Fazer) três meses que não chove aqui.\"","Faz",[],"usou o verbo no plural (Fazem)",["Esse \"fazer\" indica tempo decorrido.","Verbo sem sujeito fica na 3ª pessoa do singular.","Singular: faz."]),
+ (12,"Corrija: \"Fazem dias que ele não responde.\"","Faz dias que ele não responde.",[],"percebeu o erro mas não corrigiu o verbo",["Esse \"fazer\" indica tempo decorrido.","\"dias\" não é sujeito.","Singular: faz."]),
+ (12,"Corrija: \"Houveram vários cancelamentos de voos.\"","Houve vários cancelamentos de voos.",[],"corrigiu para outra forma incorreta",["\"Haver\" com sentido de ocorrer não tem sujeito.","\"vários cancelamentos de voos\" é objeto direto.","Singular: houve."]),
+ (13,"Corrija: \"Vão haver mudanças no horário.\"","Vai haver mudanças no horário.",[],"corrigiu só \"haver\", mantendo o auxiliar no plural",["Em locução com \"haver\" impessoal, o auxiliar também fica no singular.","\"mudanças\" não é sujeito.","Singular: vai haver."]),
+ (13,"Corrija: \"Costumavam haver festas na rua.\"","Costumava haver festas na rua.",[],"corrigiu só um dos verbos",["O verbo \"haver\" aqui não tem sujeito.","O auxiliar acompanha o verbo impessoal.","Singular: costumava haver."]),
+ (13,"Corrija: \"Vão fazer três semanas que ele se mudou.\"","Vai fazer três semanas que ele se mudou.",[],"corrigiu só um dos verbos",["O verbo \"fazer\" indica tempo e não tem sujeito.","O auxiliar acompanha o verbo impessoal.","Singular: vai fazer."]),
+ (13,"Complete: \"Não ___ (dever) haver mais vagas.\"","deve",[],"usou o plural (devem)",["\"Haver\" aqui é impessoal, sem sujeito.","O auxiliar acompanha o verbo impessoal e fica no singular.","Singular: deve."]),
+ (14,"Corrija: \"Faz-se reparos em celulares.\"","Fazem-se reparos em celulares.",[],"percebeu o erro mas manteve o singular",["Nessa construção, \"reparos\" é o sujeito (passiva sintética).","O verbo concorda com \"reparos\".","Plural: fazem-se."]),
+ (14,"Corrija: \"Vende-se ingressos para o show.\"","Vendem-se ingressos para o show.",[],"percebeu o erro mas manteve o singular",["Quem é vendido? Os ingressos.","\"Ingressos\" é o sujeito paciente.","Plural: vendem-se."]),
+ (14,"Complete: \"No portão, ___ (alugar-se) sala comercial.\"","aluga-se",[],"usou o plural (alugam-se)",["O termo que vem depois do verbo é o sujeito.","\"sala comercial\" está no singular.","Singular: aluga-se."]),
+ (14,"Complete: \"Nesta gráfica, ___ (imprimir-se) convites de casamento.\"","imprimem-se",[],"usou o singular (imprime-se)",["O termo que vem depois do verbo é o sujeito.","\"convites de casamento\" está no plural.","Plural: imprimem-se."]),
+ (15,"Corrija: \"Dependem-se de aprovação para sair.\"","Depende-se de aprovação para sair.",[],"corrigiu para outra forma incorreta",["\"de aprovação\" é preposicionado, logo não é sujeito.","Com verbo que pede preposição, o sujeito é indeterminado.","Singular: depende-se."]),
+ (15,"Complete: \"Nesta empresa, ___ (acreditar-se) em bons resultados.\"","acredita-se",[],"usou o plural (acreditam-se)",["\"Acreditar em\" pede preposição.","\"em bons resultados\" não é sujeito.","Singular: acredita-se."]),
+ (15,"Corrija: \"Gostam-se de música nesta casa.\"","Gosta-se de música nesta casa.",[],"corrigiu para outra forma incorreta",["\"Gostar de\" pede preposição.","\"de música\" não é sujeito.","Singular: gosta-se."]),
+ (15,"Complete: \"Naquele tempo, ___ (viajar-se) pouco de avião.\"","viajava-se",[],"usou o plural (viajavam-se)",["\"Viajar\" é verbo intransitivo, sem sujeito.","Não há termo para o verbo concordar: o \"se\" indetermina o sujeito.","Singular, no pretérito imperfeito: viajava-se."]),
+]
+
 # Regra de cada conceito: vira a dica 1 (ensina antes de perguntar) e entra na explicação do erro
 regras = {
  1:"O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
@@ -109,11 +174,12 @@ regras = {
  15:"Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
 }
 # Respostas que merecem crédito parcial (acertou parte, mas não a resposta completa)
-parciais = {"os convidados":["convidados"], "saíram de campo":["saíram"], "corrigiu as provas":["corrigiu"]}
+parciais = {"os convidados":["convidados"], "saíram de campo":["saíram"], "corrigiu as provas":["corrigiu"],
+ "três dias":["dias"], "derrubou as árvores":["derrubou"], "muitos turistas":["turistas"], "o prefeito":["prefeito"]}
 out={"conceitos":[{"id":i,"codigo":f"C{i}","nome":n,"nivel":l,"regra":regras[i]} for i,(n,l) in conceitos.items()],
  "pre_requisitos":[{"conceito":a,"requisito":b} for a,b in prereq],
  "diagnostico":[{"id":f"D{c}","conceito":c,"enunciado":e,"opcoes":o,"correta":o[k]} for c,(e,o,k) in diag.items()],
  "chat":[{"id":f"Q{n}","conceito":c,"enunciado":e,"gabarito":g,"aceitas":a,"parciais":parciais.get(g,[]),"criterio_parcial":p,"regra":regras[c],"dicas":[regras[c], d[0]+" "+d[1], d[2]]} for n,(c,e,g,a,p,d) in enumerate(chat,1)]}
-assert len(diag)==10 and all(len(x[5])==3 for x in chat) and len(chat)==60
+assert len(diag)==10 and all(len(x[5])==3 for x in chat) and len(chat)==120
 json.dump(out,open(DATA/"dominio.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
 print("ok",len(out["chat"]),"questões de chat")

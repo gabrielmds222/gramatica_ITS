@@ -194,3 +194,35 @@ def test_conceito_que_comeca_em_zero_pode_ser_dominado():
         p = t.proxima_questao("g")
         t.responder("g", p["questao"]["id"], p["questao"]["gabarito"])
     assert t.aluno.notas("g")[p["conceito"]] >= 80
+
+
+def test_copiar_a_frase_errada_do_enunciado_nao_da_credito():
+    import re
+    for q in BancoQuestoes()._chat:
+        m = re.match(r'Corrija: "(.*)"$', q["enunciado"])
+        if m:
+            assert avaliador.classificar(q, m.group(1)) == "errada", q["id"]
+        assert avaliador.classificar(q, q["gabarito"]) == "correta", q["id"]
+
+
+def test_banco_tem_8_questoes_por_conceito_sem_enunciado_repetido():
+    b = BancoQuestoes()
+    ids = {c["id"] for c in b.grafo_ids} if hasattr(b, "grafo_ids") else set(range(1, 16))
+    por = {c: [q for q in b._chat if q["conceito"] == c] for c in ids}
+    assert all(len(v) == 8 for v in por.values())
+    enunciados = [q["enunciado"] for q in b._chat]
+    assert len(enunciados) == len(set(enunciados)) == 120
+
+
+def test_fundamentos_vem_antes_mesmo_com_nota_maior():
+    """Acertou só D1 no diagnóstico: começa por C2 (nível 0, nota 0), depois volta a C1 e só então vai a C3."""
+    from src.dominio.grafo import Grafo
+    from src.dominio import seletor
+    g = Grafo()
+    notas = {c: 0 for c in g.ids()}
+    notas[1] = 40
+    assert seletor.proximo_conceito(g, notas, None) == 2
+    notas[2] = 85
+    assert seletor.proximo_conceito(g, notas, 2) == 1      # C1 (nível 0, nota 40) antes de C3 (nível 1, nota 0)
+    notas[1] = 85
+    assert seletor.proximo_conceito(g, notas, 1) == 3

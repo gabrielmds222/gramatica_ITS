@@ -29,10 +29,11 @@ def reforco(grafo, notas):
 
 def proximo_conceito(grafo, notas, atual=None):
     """Fica no conceito atual até dominá-lo (ou até ele deixar de estar liberado).
-    Senão, escolhe o liberado com a menor nota (empate: menor nível, depois menor id). None se tudo dominado."""
+    Senão, escolhe o liberado de menor nível no grafo (os fundamentos vêm antes) e, dentro do mesmo nível,
+    o de menor nota (empate: menor id). None se tudo dominado."""
     cands = liberados(grafo, notas)
     if not cands:
         return None
     if atual in cands:
         return atual
-    return min(cands, key=lambda c: (notas.get(c, 0), grafo.conceitos[c]["nivel"], c))
+    return min(cands, key=lambda c: (grafo.conceitos[c]["nivel"], notas.get(c, 0), c))

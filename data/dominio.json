@@ -1216,6 +1216,940 @@
     "\"Viver\" é verbo intransitivo, sem sujeito. Não há termo para o verbo concordar.",
     "Singular com \"se\": vive-se."
    ]
+  },
+  {
+   "id": "Q61",
+   "conceito": 1,
+   "enunciado": "Complete: \"Tu ___ (saber) a resposta agora.\"",
+   "gabarito": "sabes",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "escreveu uma forma de saber, mas em outra pessoa ou tempo",
+   "regra": "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+   "dicas": [
+    "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+    "Identifique quem sabe e em que tempo. \"Tu\" é 2ª pessoa do singular e \"agora\" indica presente.",
+    "Presente de \"saber\", 2ª pessoa do singular: sab_s."
+   ]
+  },
+  {
+   "id": "Q62",
+   "conceito": 1,
+   "enunciado": "Complete: \"As alunas ___ (trazer) os cadernos agora.\"",
+   "gabarito": "trazem",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "escreveu uma forma de trazer, mas em outra pessoa ou tempo",
+   "regra": "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+   "dicas": [
+    "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+    "Identifique quem traz e em que tempo. \"As alunas\" é 3ª pessoa do plural e \"agora\" indica presente.",
+    "Presente de \"trazer\", 3ª pessoa do plural: traz_m."
+   ]
+  },
+  {
+   "id": "Q63",
+   "conceito": 1,
+   "enunciado": "Complete: \"Nós ___ (vir) ontem à festa.\"",
+   "gabarito": "viemos",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "escreveu uma forma de vir, mas em outra pessoa ou tempo",
+   "regra": "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+   "dicas": [
+    "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+    "Identifique quem veio e quando. \"Nós\" é 1ª pessoa do plural e \"ontem\" pede pretérito perfeito.",
+    "Pretérito perfeito de \"vir\", 1ª pessoa do plural: viem_s."
+   ]
+  },
+  {
+   "id": "Q64",
+   "conceito": 1,
+   "enunciado": "Complete: \"Eles não ___ (poder) sair ontem.\"",
+   "gabarito": "puderam",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "escreveu uma forma de poder, mas em outra pessoa ou tempo",
+   "regra": "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+   "dicas": [
+    "O verbo muda de forma conforme a pessoa (eu, tu, ele, nós, vós, eles) e o tempo. Descubra quem faz a ação e escolha a forma do verbo para essa pessoa e esse tempo.",
+    "Identifique quem não pôde e quando. \"Eles\" é 3ª pessoa do plural e \"ontem\" pede pretérito perfeito.",
+    "Pretérito perfeito de \"poder\", 3ª pessoa do plural: pud_ram."
+   ]
+  },
+  {
+   "id": "Q65",
+   "conceito": 2,
+   "enunciado": "Em \"Faltam três dias para a prova\", qual é o sujeito?",
+   "gabarito": "três dias",
+   "aceitas": [
+    "Três dias"
+   ],
+   "parciais": [
+    "dias"
+   ],
+   "criterio_parcial": "disse apenas \"dias\"",
+   "regra": "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+   "dicas": [
+    "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+    "Pergunte ao verbo: o que falta? O sujeito nem sempre vem antes do verbo.",
+    "O que falta? \"três dias\"."
+   ]
+  },
+  {
+   "id": "Q66",
+   "conceito": 2,
+   "enunciado": "Em \"O vento forte derrubou as árvores\", qual é o predicado?",
+   "gabarito": "derrubou as árvores",
+   "aceitas": [
+    "derrubou as árvores."
+   ],
+   "parciais": [
+    "derrubou"
+   ],
+   "criterio_parcial": "disse apenas \"derrubou\"",
+   "regra": "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+   "dicas": [
+    "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+    "O predicado é o que se declara sobre o sujeito. Ache primeiro o sujeito: quem derrubou as árvores?",
+    "O sujeito é \"O vento forte\". O predicado é o resto."
+   ]
+  },
+  {
+   "id": "Q67",
+   "conceito": 2,
+   "enunciado": "Em \"Muitos turistas visitam a cidade\", qual é o sujeito?",
+   "gabarito": "muitos turistas",
+   "aceitas": [
+    "Muitos turistas"
+   ],
+   "parciais": [
+    "turistas"
+   ],
+   "criterio_parcial": "disse apenas \"turistas\"",
+   "regra": "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+   "dicas": [
+    "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+    "Pergunte ao verbo: quem visita a cidade? O sujeito é quem pratica a ação.",
+    "Quem visita? \"muitos turistas\"."
+   ]
+  },
+  {
+   "id": "Q68",
+   "conceito": 2,
+   "enunciado": "Em \"Hoje, o prefeito inaugurou a ponte\", qual é o sujeito?",
+   "gabarito": "o prefeito",
+   "aceitas": [
+    "O prefeito"
+   ],
+   "parciais": [
+    "prefeito"
+   ],
+   "criterio_parcial": "disse apenas \"prefeito\"",
+   "regra": "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+   "dicas": [
+    "Sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda; predicado é tudo o que se diz sobre ele. Para achar o sujeito, pergunte ao verbo: quem? ou o quê? (Quem chegou? O que aumentou?)",
+    "Pergunte ao verbo: quem inaugurou? \"Hoje\" indica o tempo e não é o sujeito.",
+    "Quem inaugurou a ponte? \"o prefeito\"."
+   ]
+  },
+  {
+   "id": "Q69",
+   "conceito": 3,
+   "enunciado": "Em \"O barulho das obras incomodou os moradores\", qual é o núcleo do sujeito?",
+   "gabarito": "barulho",
+   "aceitas": [
+    "O barulho"
+   ],
+   "parciais": [],
+   "criterio_parcial": "citou \"obras\" ou \"moradores\"",
+   "regra": "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+   "dicas": [
+    "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+    "O núcleo é a palavra principal do sujeito, a que o verbo acompanha. O que incomodou: o barulho ou as obras?",
+    "Núcleo: barulho. \"das obras\" apenas o especifica."
+   ]
+  },
+  {
+   "id": "Q70",
+   "conceito": 3,
+   "enunciado": "Em \"As ideias do novo gerente agradaram à equipe\", qual é o núcleo do sujeito?",
+   "gabarito": "ideias",
+   "aceitas": [
+    "As ideias"
+   ],
+   "parciais": [],
+   "criterio_parcial": "citou \"gerente\" ou \"equipe\"",
+   "regra": "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+   "dicas": [
+    "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+    "Procure a palavra que o verbo \"agradaram\" acompanha. O que agradou: as ideias ou o gerente?",
+    "Núcleo: ideias."
+   ]
+  },
+  {
+   "id": "Q71",
+   "conceito": 3,
+   "enunciado": "Em \"O sabor dos doces caseiros conquistou os clientes\", qual é o núcleo do sujeito?",
+   "gabarito": "sabor",
+   "aceitas": [
+    "O sabor"
+   ],
+   "parciais": [],
+   "criterio_parcial": "citou \"doces\" ou \"caseiros\"",
+   "regra": "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+   "dicas": [
+    "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+    "O núcleo é a palavra com a qual o verbo concorda. O que conquistou os clientes: o sabor ou os doces?",
+    "Núcleo: sabor."
+   ]
+  },
+  {
+   "id": "Q72",
+   "conceito": 3,
+   "enunciado": "Em \"Uma lista de exigências foi entregue ao diretor\", qual é o núcleo do sujeito?",
+   "gabarito": "lista",
+   "aceitas": [
+    "Uma lista"
+   ],
+   "parciais": [],
+   "criterio_parcial": "citou \"exigências\" ou \"diretor\"",
+   "regra": "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+   "dicas": [
+    "Núcleo é a palavra principal do sujeito, aquela que o verbo acompanha. As outras (artigos, adjetivos, \"de + substantivo\") só a especificam. Em \"O preço dos livros subiu\", o núcleo é \"preço\".",
+    "Ache o que foi entregue. O que foi entregue: a lista ou as exigências?",
+    "Núcleo: lista."
+   ]
+  },
+  {
+   "id": "Q73",
+   "conceito": 4,
+   "enunciado": "Corrija: \"Os cachorros latiu a noite toda.\"",
+   "gabarito": "Os cachorros latiram a noite toda.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu o verbo para outra forma incorreta",
+   "regra": "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+   "dicas": [
+    "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+    "O verbo deve concordar com o sujeito em número. \"Os cachorros\" está no plural.",
+    "Plural: latiram."
+   ]
+  },
+  {
+   "id": "Q74",
+   "conceito": 4,
+   "enunciado": "Corrija: \"O motorista pararam no sinal.\"",
+   "gabarito": "O motorista parou no sinal.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "regra": "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+   "dicas": [
+    "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+    "Compare o número do sujeito com o do verbo. \"O motorista\" está no singular.",
+    "Singular: parou."
+   ]
+  },
+  {
+   "id": "Q75",
+   "conceito": 4,
+   "enunciado": "Corrija: \"Os jogadores treinava todos os dias.\"",
+   "gabarito": "Os jogadores treinavam todos os dias.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no singular",
+   "regra": "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+   "dicas": [
+    "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+    "O verbo deve concordar com o sujeito. \"Os jogadores\" está no plural.",
+    "Plural: treinavam."
+   ]
+  },
+  {
+   "id": "Q76",
+   "conceito": 4,
+   "enunciado": "Corrija: \"A criança sorriram para a câmera.\"",
+   "gabarito": "A criança sorriu para a câmera.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "regra": "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+   "dicas": [
+    "O verbo concorda com o sujeito em número e pessoa: sujeito no singular pede verbo no singular; sujeito no plural pede verbo no plural. Ex.: \"O aluno chegou\" / \"Os alunos chegaram\".",
+    "Quem sorriu? Veja o número do sujeito. \"A criança\" está no singular.",
+    "Singular: sorriu."
+   ]
+  },
+  {
+   "id": "Q77",
+   "conceito": 5,
+   "enunciado": "Corrija: \"O custo dos materiais subiram bastante.\"",
+   "gabarito": "O custo dos materiais subiu bastante.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "identificou o erro mas não corrigiu o verbo",
+   "regra": "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+   "dicas": [
+    "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+    "Quem subiu: o custo ou os materiais? O verbo concorda com o núcleo do sujeito, não com o termo mais próximo.",
+    "Núcleo \"custo\" (singular): subiu."
+   ]
+  },
+  {
+   "id": "Q78",
+   "conceito": 5,
+   "enunciado": "Corrija: \"A venda de ingressos, iniciada ontem, terminaram hoje.\"",
+   "gabarito": "A venda de ingressos, iniciada ontem, terminou hoje.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu o verbo para outra forma incorreta",
+   "regra": "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+   "dicas": [
+    "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+    "Ignore o trecho entre vírgulas e ache o núcleo. O núcleo é \"venda\", no singular.",
+    "Singular: terminou."
+   ]
+  },
+  {
+   "id": "Q79",
+   "conceito": 5,
+   "enunciado": "Corrija: \"A entrega das encomendas atrasaram por causa da chuva.\"",
+   "gabarito": "A entrega das encomendas atrasou por causa da chuva.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "identificou o erro mas não corrigiu o verbo",
+   "regra": "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+   "dicas": [
+    "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+    "O que atrasou: a entrega ou as encomendas? \"das encomendas\" apenas especifica o núcleo.",
+    "Núcleo \"entrega\" (singular): atrasou."
+   ]
+  },
+  {
+   "id": "Q80",
+   "conceito": 5,
+   "enunciado": "Corrija: \"O desempenho dos atletas, apesar das lesões, surpreenderam.\"",
+   "gabarito": "O desempenho dos atletas, apesar das lesões, surpreendeu.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu o verbo para outra forma incorreta",
+   "regra": "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+   "dicas": [
+    "Termos entre o sujeito e o verbo (como \"de + substantivo\" ou trechos entre vírgulas) não mudam a concordância: o verbo concorda com o núcleo do sujeito. Ex.: \"O preço dos livros aumentou\".",
+    "Ignore os termos entre o sujeito e o verbo. O núcleo é \"desempenho\".",
+    "Singular: surpreendeu."
+   ]
+  },
+  {
+   "id": "Q81",
+   "conceito": 6,
+   "enunciado": "Corrija: \"Surgiu novas oportunidades no mercado.\"",
+   "gabarito": "Surgiram novas oportunidades no mercado.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "regra": "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+   "dicas": [
+    "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+    "Procure o sujeito: o que surgiu? O sujeito (\"novas oportunidades\") vem depois do verbo.",
+    "Plural: surgiram."
+   ]
+  },
+  {
+   "id": "Q82",
+   "conceito": 6,
+   "enunciado": "Corrija: \"Faltou ao evento os convidados de honra.\"",
+   "gabarito": "Faltaram ao evento os convidados de honra.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "regra": "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+   "dicas": [
+    "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+    "Quem faltou? Procure o sujeito. O sujeito é \"os convidados de honra\", depois do verbo.",
+    "Plural: faltaram."
+   ]
+  },
+  {
+   "id": "Q83",
+   "conceito": 6,
+   "enunciado": "Corrija: \"Aconteceu ontem vários acidentes na avenida.\"",
+   "gabarito": "Aconteceram ontem vários acidentes na avenida.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "regra": "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+   "dicas": [
+    "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+    "O que aconteceu? Procure o sujeito. \"vários acidentes\" é o sujeito, posposto ao verbo.",
+    "Plural: aconteceram."
+   ]
+  },
+  {
+   "id": "Q84",
+   "conceito": 6,
+   "enunciado": "Corrija: \"Existe no museu peças muito raras.\"",
+   "gabarito": "Existem no museu peças muito raras.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "regra": "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+   "dicas": [
+    "Mesmo quando vem depois do verbo, o sujeito continua mandando na concordância. Pergunte ao verbo quem faz a ação. Ex.: \"Chegaram os convidados\" (sujeito: os convidados).",
+    "O que existe no museu? Procure o sujeito. O sujeito é \"peças muito raras\", depois do verbo.",
+    "Plural: existem."
+   ]
+  },
+  {
+   "id": "Q85",
+   "conceito": 7,
+   "enunciado": "Corrija: \"O professor e os alunos saiu da sala.\"",
+   "gabarito": "O professor e os alunos saíram da sala.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no singular",
+   "regra": "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+   "dicas": [
+    "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+    "Quantos núcleos tem o sujeito? \"O professor\" e \"os alunos\" formam um sujeito composto.",
+    "Plural: saíram."
+   ]
+  },
+  {
+   "id": "Q86",
+   "conceito": 7,
+   "enunciado": "Corrija: \"A chuva e o vento destruiu a plantação.\"",
+   "gabarito": "A chuva e o vento destruíram a plantação.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no singular",
+   "regra": "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+   "dicas": [
+    "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+    "Quantos núcleos tem o sujeito? Dois núcleos ligados por \"e\".",
+    "Plural: destruíram."
+   ]
+  },
+  {
+   "id": "Q87",
+   "conceito": 7,
+   "enunciado": "Corrija: \"Ana, Bruno e Carla viajou ontem.\"",
+   "gabarito": "Ana, Bruno e Carla viajaram ontem.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no singular",
+   "regra": "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+   "dicas": [
+    "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+    "Quantas pessoas formam o sujeito? Três núcleos: Ana, Bruno e Carla.",
+    "Plural: viajaram."
+   ]
+  },
+  {
+   "id": "Q88",
+   "conceito": 7,
+   "enunciado": "Corrija: \"A escola e a biblioteca abre cedo.\"",
+   "gabarito": "A escola e a biblioteca abrem cedo.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no singular",
+   "regra": "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+   "dicas": [
+    "Sujeito composto (dois ou mais núcleos, geralmente ligados por \"e\") leva o verbo no plural. Ex.: \"O pai e a mãe chegaram\".",
+    "Quantos núcleos tem o sujeito? \"A escola\" e \"a biblioteca\" formam um sujeito composto.",
+    "Plural: abrem."
+   ]
+  },
+  {
+   "id": "Q89",
+   "conceito": 8,
+   "enunciado": "Corrija: \"A torcida vibraram com o gol.\"",
+   "gabarito": "A torcida vibrou com o gol.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "regra": "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+   "dicas": [
+    "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+    "\"Torcida\" está no singular ou no plural? Coletivo no singular pede verbo no singular.",
+    "Singular: vibrou."
+   ]
+  },
+  {
+   "id": "Q90",
+   "conceito": 8,
+   "enunciado": "Corrija: \"O grupo discutiram o projeto.\"",
+   "gabarito": "O grupo discutiu o projeto.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "regra": "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+   "dicas": [
+    "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+    "Olhe a forma da palavra \"grupo\". O núcleo é um coletivo, no singular.",
+    "Singular: discutiu."
+   ]
+  },
+  {
+   "id": "Q91",
+   "conceito": 8,
+   "enunciado": "Corrija: \"A matilha avançaram sobre a presa.\"",
+   "gabarito": "A matilha avançou sobre a presa.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "regra": "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+   "dicas": [
+    "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+    "\"Matilha\" é um coletivo. Coletivo no singular pede verbo no singular.",
+    "Singular: avançou."
+   ]
+  },
+  {
+   "id": "Q92",
+   "conceito": 8,
+   "enunciado": "Corrija: \"A população decidiram votar.\"",
+   "gabarito": "A população decidiu votar.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "manteve o verbo no plural",
+   "regra": "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+   "dicas": [
+    "Substantivo coletivo (turma, equipe, multidão, bando) está no singular e pede verbo no singular, mesmo designando muitos seres. Ex.: \"A equipe venceu\".",
+    "Qual é o núcleo do sujeito? \"População\" é um coletivo, no singular.",
+    "Singular: decidiu."
+   ]
+  },
+  {
+   "id": "Q93",
+   "conceito": 9,
+   "enunciado": "Complete: \"A maior parte dos funcionários ___ (aprovar) a proposta ontem.\"",
+   "gabarito": "aprovou",
+   "aceitas": [
+    "aprovaram"
+   ],
+   "parciais": [],
+   "criterio_parcial": "escreveu o verbo em outro tempo",
+   "regra": "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+   "dicas": [
+    "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+    "Com a expressão partitiva, a norma admite duas concordâncias. Concorde com \"parte\" (singular) ou com \"funcionários\" (plural).",
+    "Singular (aprovou) ou plural (aprovaram)."
+   ]
+  },
+  {
+   "id": "Q94",
+   "conceito": 9,
+   "enunciado": "Complete: \"Trinta por cento dos eleitores ___ (votar) em branco na última eleição.\"",
+   "gabarito": "votaram",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o singular (votou)",
+   "regra": "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+   "dicas": [
+    "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+    "Com porcentagem, o verbo concorda com o substantivo que a segue. \"dos eleitores\" está no plural.",
+    "Plural: votaram."
+   ]
+  },
+  {
+   "id": "Q95",
+   "conceito": 9,
+   "enunciado": "Complete: \"A maioria dos moradores ___ (concordar) com a mudança.\"",
+   "gabarito": "concorda",
+   "aceitas": [
+    "concordam"
+   ],
+   "parciais": [],
+   "criterio_parcial": "escreveu o verbo em outro tempo",
+   "regra": "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+   "dicas": [
+    "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+    "Com a expressão partitiva, a norma admite duas concordâncias. Concorde com \"maioria\" (singular) ou com \"moradores\" (plural).",
+    "Singular (concorda) ou plural (concordam)."
+   ]
+  },
+  {
+   "id": "Q96",
+   "conceito": 9,
+   "enunciado": "Complete: \"Metade dos convidados ___ (chegar) ontem.\"",
+   "gabarito": "chegou",
+   "aceitas": [
+    "chegaram"
+   ],
+   "parciais": [],
+   "criterio_parcial": "escreveu o verbo em outro tempo",
+   "regra": "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+   "dicas": [
+    "Com expressões partitivas (\"a maioria de\", \"a maior parte de\"), o verbo pode concordar com o coletivo ou com o plural que o segue. Com porcentagem, concorda-se com o substantivo que acompanha o número: \"Vinte por cento da turma faltou\"; \"Dez por cento dos candidatos desistiram\".",
+    "\"Metade\" é uma expressão partitiva: a norma admite duas concordâncias. Concorde com \"metade\" (singular) ou com \"convidados\" (plural).",
+    "Singular (chegou) ou plural (chegaram)."
+   ]
+  },
+  {
+   "id": "Q97",
+   "conceito": 10,
+   "enunciado": "Complete: \"Somos nós que ___ (cuidar) do jardim.\"",
+   "gabarito": "cuidamos",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou a 3ª pessoa (cuidam)",
+   "regra": "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+   "dicas": [
+    "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+    "O \"que\" retoma qual palavra? O \"que\" retoma \"nós\".",
+    "1ª pessoa do plural: cuidamos."
+   ]
+  },
+  {
+   "id": "Q98",
+   "conceito": 10,
+   "enunciado": "Complete: \"Fui eu quem ___ (abrir) a porta.\"",
+   "gabarito": "abriu",
+   "aceitas": [
+    "abri"
+   ],
+   "parciais": [],
+   "criterio_parcial": "usou outra forma do verbo",
+   "regra": "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+   "dicas": [
+    "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+    "Com \"quem\", a norma aceita a 3ª pessoa ou a concordância com o antecedente. O antecedente de \"quem\" é \"eu\".",
+    "3ª pessoa (abriu) ou 1ª pessoa (abri)."
+   ]
+  },
+  {
+   "id": "Q99",
+   "conceito": 10,
+   "enunciado": "Complete: \"Foram vocês que ___ (esquecer) os documentos.\"",
+   "gabarito": "esqueceram",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o singular (esqueceu)",
+   "regra": "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+   "dicas": [
+    "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+    "A que o \"que\" se refere? O \"que\" retoma \"vocês\" (3ª pessoa do plural).",
+    "Plural: esqueceram."
+   ]
+  },
+  {
+   "id": "Q100",
+   "conceito": 10,
+   "enunciado": "Complete: \"Sou eu que ___ (pagar) as contas.\"",
+   "gabarito": "pago",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou a 3ª pessoa (paga)",
+   "regra": "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+   "dicas": [
+    "Com o pronome relativo \"que\", o verbo concorda com o termo a que o \"que\" se refere (o antecedente). Ex.: \"Fui eu que resolvi\"; \"São eles que fazem\".",
+    "O \"que\" retoma qual palavra? O \"que\" retoma \"eu\".",
+    "1ª pessoa do singular: pago."
+   ]
+  },
+  {
+   "id": "Q101",
+   "conceito": 11,
+   "enunciado": "Complete: \"Você e eu ___ (querer) ajudar.\"",
+   "gabarito": "queremos",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou a 3ª pessoa (querem)",
+   "regra": "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+   "dicas": [
+    "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+    "Quando há 1ª pessoa no sujeito composto, ela prevalece. \"Você\" é 3ª pessoa; \"eu\", 1ª.",
+    "1ª pessoa do plural: queremos."
+   ]
+  },
+  {
+   "id": "Q102",
+   "conceito": 11,
+   "enunciado": "Complete: \"Ele e eu ___ (morar) no mesmo bairro.\"",
+   "gabarito": "moramos",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou a 3ª pessoa (moram)",
+   "regra": "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+   "dicas": [
+    "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+    "Identifique as pessoas do discurso no sujeito composto. \"Ele\" é 3ª pessoa; \"eu\", 1ª.",
+    "A 1ª pessoa prevalece: moramos."
+   ]
+  },
+  {
+   "id": "Q103",
+   "conceito": 11,
+   "enunciado": "Complete: \"Eu, tu e ela ___ (ir) à praia ontem.\"",
+   "gabarito": "fomos",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou outra pessoa",
+   "regra": "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+   "dicas": [
+    "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+    "Observe as pessoas que formam o sujeito. Há \"eu\" (1ª pessoa) no sujeito, e ela prevalece.",
+    "Pretérito perfeito de \"ir\", 1ª pessoa do plural: fomos."
+   ]
+  },
+  {
+   "id": "Q104",
+   "conceito": 11,
+   "enunciado": "Complete: \"Eu e meus irmãos ___ (acordar) cedo.\"",
+   "gabarito": "acordamos",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou a 3ª pessoa (acordam)",
+   "regra": "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+   "dicas": [
+    "Quando o sujeito composto reúne pessoas diferentes, a 1ª pessoa prevalece: o verbo vai para a 1ª pessoa do plural (nós). Ex.: \"Eu e você vamos\".",
+    "Observe as pessoas que formam o sujeito. \"Eu\" (1ª pessoa) e \"meus irmãos\" (3ª pessoa).",
+    "A 1ª pessoa prevalece: acordamos."
+   ]
+  },
+  {
+   "id": "Q105",
+   "conceito": 12,
+   "enunciado": "Complete: \"___ (Haver) várias dúvidas sobre o conteúdo na aula de ontem.\"",
+   "gabarito": "Houve",
+   "aceitas": [
+    "Havia"
+   ],
+   "parciais": [],
+   "criterio_parcial": "usou o verbo no plural (Houveram ou Haviam)",
+   "regra": "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+   "dicas": [
+    "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+    "\"Haver\" com sentido de existir ou ocorrer não tem sujeito. \"várias dúvidas\" é objeto, não sujeito.",
+    "Fica no singular: houve (ou havia)."
+   ]
+  },
+  {
+   "id": "Q106",
+   "conceito": 12,
+   "enunciado": "Complete: \"___ (Fazer) três meses que não chove aqui.\"",
+   "gabarito": "Faz",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o verbo no plural (Fazem)",
+   "regra": "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+   "dicas": [
+    "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+    "Esse \"fazer\" indica tempo decorrido. Verbo sem sujeito fica na 3ª pessoa do singular.",
+    "Singular: faz."
+   ]
+  },
+  {
+   "id": "Q107",
+   "conceito": 12,
+   "enunciado": "Corrija: \"Fazem dias que ele não responde.\"",
+   "gabarito": "Faz dias que ele não responde.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas não corrigiu o verbo",
+   "regra": "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+   "dicas": [
+    "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+    "Esse \"fazer\" indica tempo decorrido. \"dias\" não é sujeito.",
+    "Singular: faz."
+   ]
+  },
+  {
+   "id": "Q108",
+   "conceito": 12,
+   "enunciado": "Corrija: \"Houveram vários cancelamentos de voos.\"",
+   "gabarito": "Houve vários cancelamentos de voos.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu para outra forma incorreta",
+   "regra": "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+   "dicas": [
+    "Os verbos \"haver\" (com sentido de existir ou ocorrer) e \"fazer\" (indicando tempo decorrido) não têm sujeito e ficam sempre na 3ª pessoa do singular. Ex.: \"Havia muitos alunos\"; \"Faz dois anos\".",
+    "\"Haver\" com sentido de ocorrer não tem sujeito. \"vários cancelamentos de voos\" é objeto direto.",
+    "Singular: houve."
+   ]
+  },
+  {
+   "id": "Q109",
+   "conceito": 13,
+   "enunciado": "Corrija: \"Vão haver mudanças no horário.\"",
+   "gabarito": "Vai haver mudanças no horário.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu só \"haver\", mantendo o auxiliar no plural",
+   "regra": "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+   "dicas": [
+    "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+    "Em locução com \"haver\" impessoal, o auxiliar também fica no singular. \"mudanças\" não é sujeito.",
+    "Singular: vai haver."
+   ]
+  },
+  {
+   "id": "Q110",
+   "conceito": 13,
+   "enunciado": "Corrija: \"Costumavam haver festas na rua.\"",
+   "gabarito": "Costumava haver festas na rua.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu só um dos verbos",
+   "regra": "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+   "dicas": [
+    "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+    "O verbo \"haver\" aqui não tem sujeito. O auxiliar acompanha o verbo impessoal.",
+    "Singular: costumava haver."
+   ]
+  },
+  {
+   "id": "Q111",
+   "conceito": 13,
+   "enunciado": "Corrija: \"Vão fazer três semanas que ele se mudou.\"",
+   "gabarito": "Vai fazer três semanas que ele se mudou.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu só um dos verbos",
+   "regra": "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+   "dicas": [
+    "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+    "O verbo \"fazer\" indica tempo e não tem sujeito. O auxiliar acompanha o verbo impessoal.",
+    "Singular: vai fazer."
+   ]
+  },
+  {
+   "id": "Q112",
+   "conceito": 13,
+   "enunciado": "Complete: \"Não ___ (dever) haver mais vagas.\"",
+   "gabarito": "deve",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o plural (devem)",
+   "regra": "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+   "dicas": [
+    "Em locução verbal com \"haver\" ou \"fazer\" impessoais, o verbo auxiliar também fica no singular. Ex.: \"Deve haver soluções\"; \"Vai fazer dois anos\".",
+    "\"Haver\" aqui é impessoal, sem sujeito. O auxiliar acompanha o verbo impessoal e fica no singular.",
+    "Singular: deve."
+   ]
+  },
+  {
+   "id": "Q113",
+   "conceito": 14,
+   "enunciado": "Corrija: \"Faz-se reparos em celulares.\"",
+   "gabarito": "Fazem-se reparos em celulares.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "regra": "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+   "dicas": [
+    "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+    "Nessa construção, \"reparos\" é o sujeito (passiva sintética). O verbo concorda com \"reparos\".",
+    "Plural: fazem-se."
+   ]
+  },
+  {
+   "id": "Q114",
+   "conceito": 14,
+   "enunciado": "Corrija: \"Vende-se ingressos para o show.\"",
+   "gabarito": "Vendem-se ingressos para o show.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "percebeu o erro mas manteve o singular",
+   "regra": "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+   "dicas": [
+    "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+    "Quem é vendido? Os ingressos. \"Ingressos\" é o sujeito paciente.",
+    "Plural: vendem-se."
+   ]
+  },
+  {
+   "id": "Q115",
+   "conceito": 14,
+   "enunciado": "Complete: \"No portão, ___ (alugar-se) sala comercial.\"",
+   "gabarito": "aluga-se",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o plural (alugam-se)",
+   "regra": "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+   "dicas": [
+    "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+    "O termo que vem depois do verbo é o sujeito. \"sala comercial\" está no singular.",
+    "Singular: aluga-se."
+   ]
+  },
+  {
+   "id": "Q116",
+   "conceito": 14,
+   "enunciado": "Complete: \"Nesta gráfica, ___ (imprimir-se) convites de casamento.\"",
+   "gabarito": "imprimem-se",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o singular (imprime-se)",
+   "regra": "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+   "dicas": [
+    "Na voz passiva sintética (verbo + \"se\"), o termo que vem depois é o sujeito e o verbo concorda com ele. Ex.: \"Vendem-se casas\" (sujeito: casas); \"Vende-se casa\".",
+    "O termo que vem depois do verbo é o sujeito. \"convites de casamento\" está no plural.",
+    "Plural: imprimem-se."
+   ]
+  },
+  {
+   "id": "Q117",
+   "conceito": 15,
+   "enunciado": "Corrija: \"Dependem-se de aprovação para sair.\"",
+   "gabarito": "Depende-se de aprovação para sair.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu para outra forma incorreta",
+   "regra": "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+   "dicas": [
+    "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+    "\"de aprovação\" é preposicionado, logo não é sujeito. Com verbo que pede preposição, o sujeito é indeterminado.",
+    "Singular: depende-se."
+   ]
+  },
+  {
+   "id": "Q118",
+   "conceito": 15,
+   "enunciado": "Complete: \"Nesta empresa, ___ (acreditar-se) em bons resultados.\"",
+   "gabarito": "acredita-se",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o plural (acreditam-se)",
+   "regra": "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+   "dicas": [
+    "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+    "\"Acreditar em\" pede preposição. \"em bons resultados\" não é sujeito.",
+    "Singular: acredita-se."
+   ]
+  },
+  {
+   "id": "Q119",
+   "conceito": 15,
+   "enunciado": "Corrija: \"Gostam-se de música nesta casa.\"",
+   "gabarito": "Gosta-se de música nesta casa.",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "corrigiu para outra forma incorreta",
+   "regra": "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+   "dicas": [
+    "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+    "\"Gostar de\" pede preposição. \"de música\" não é sujeito.",
+    "Singular: gosta-se."
+   ]
+  },
+  {
+   "id": "Q120",
+   "conceito": 15,
+   "enunciado": "Complete: \"Naquele tempo, ___ (viajar-se) pouco de avião.\"",
+   "gabarito": "viajava-se",
+   "aceitas": [],
+   "parciais": [],
+   "criterio_parcial": "usou o plural (viajavam-se)",
+   "regra": "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+   "dicas": [
+    "Com verbos que não têm objeto direto (que pedem preposição ou não têm complemento), o \"se\" indetermina o sujeito e o verbo fica no singular. Ex.: \"Precisa-se de funcionários\"; \"Vive-se bem aqui\".",
+    "\"Viajar\" é verbo intransitivo, sem sujeito. Não há termo para o verbo concordar: o \"se\" indetermina o sujeito.",
+    "Singular, no pretérito imperfeito: viajava-se."
+   ]
   }
  ]
 }
